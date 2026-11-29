@@ -1,54 +1,6 @@
 {
-  "actualizado": "2026-11-28T07:15:00-05:00",
+  "actualizado": "2026-11-29T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "alphabet-q3-2026-results",
-      "titulo": "Alphabet T3: Cloud +103%, Gemini 1.000M usuarios",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://www.cnbc.com/2026/10/28/alphabet-googl-earnings-q3-2026.html",
-      "reportado_en": "informes/2026-10-29.md"
-    },
-    {
-      "id": "microsoft-q1-fy27-results",
-      "titulo": "Microsoft T1 FY27: Azure +48%, sin cifra de Copilot",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://www.investing.com/news/company-news/microsoft-q1-fy27-slides-cloud-surge-drives-19-revenue-growth-93CH-4981234",
-      "reportado_en": "informes/2026-10-29.md"
-    },
-    {
-      "id": "google-gemini-4-carbon",
-      "titulo": "Gemini 4 Carbon (ciberseguridad, acceso restringido)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://www.investing.com/news/stock-market-news/google-unveils-gemini-4-carbon-with-advanced-cybersecurity-features-4980345",
-      "reportado_en": "informes/2026-10-29.md"
-    },
-    {
-      "id": "deepmind-genie-4",
-      "titulo": "DeepMind Genie 4",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-10-27",
-      "url": "https://officechai.com/ai/google-genie-4/",
-      "reportado_en": "informes/2026-10-29.md"
-    },
-    {
-      "id": "oracle-google-tpu-2027",
-      "titulo": "Oracle ofrecerá TPU de Google en OCI (2027)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-10-27",
-      "url": "https://www.nextplatform.com/ai/2026/10/27/oracle-is-expanding-the-accelerator-options-in-oci-for-enterprises/5305815",
-      "reportado_en": "informes/2026-10-29.md"
-    },
-    {
-      "id": "meta-95b-equity-raise",
-      "titulo": "Meta capta hasta US$95.000M en acciones",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-10-26",
-      "url": "https://www.ksl.com/article/51641059/meta-eyes-record-95-billion-equity-raise-to-fund-ai-expansion",
-      "reportado_en": "informes/2026-10-29.md"
-    },
     {
       "id": "amazon-q3-2026-results",
       "titulo": "Amazon T3: AWS +39%, backlog US$578.000M",
@@ -2208,6 +2160,126 @@
       "fecha_anuncio": "2026-11-27",
       "url": "https://scmp.com/week-asia/economics/article/3374665/singapore-seeks-us-talks-ai-chip-export-rules-amid-nvidia-fallout-megaspeed-probe",
       "reportado_en": "informes/2026-11-28"
+    },
+    {
+      "id": "openai-countersues-apple-trade-secrets",
+      "titulo": "OpenAI contrademanda a Apple",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "google-workspace-mcp-agents-deadline",
+      "titulo": "Workspace exige MCP/CLI a agentes desde 1 feb 2027",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-11-24",
+      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "anthropic-denies-claude-sabotage-claims",
+      "titulo": "Anthropic niega sabotaje de Claude",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-11-28",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "uk-parliament-metr-report-anthropic",
+      "titulo": "Parlamento británico pide informe METR sin censura",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-11-28",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "adobe-black-friday-final-13-1b",
+      "titulo": "Black Friday final US$13.100M (+11,1%)",
+      "empresa": "Comercio",
+      "fecha_anuncio": "2026-11-28",
+      "url": "https://mlq.ai/news/black-friday-2026-adobe-tracks-825-billion-online-so-far-up-91/",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "nvidia-huang-congress-dates-dec",
+      "titulo": "Huang en Cámara 1 dic y Senado 3 dic",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-11-28",
+      "url": "https://nypost.com/2026/11/28/us-news/nvidia-ceo-jensen-huang-faces-capitol-hill-grilling-over-affairs-china-chip-sales/",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "nvidia-rtx-spark-desktops-on-sale",
+      "titulo": "Mini PC RTX Spark a la venta",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://jingletree.com/the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-msi-309939.html",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "gemini-api-tool-retrieval-preview",
+      "titulo": "Gemini API Tool Retrieval preview",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-11-28",
+      "url": "https://aistart.ai/ainews/gemini-api-tool-retrieval-agents",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "japan-ai-law-penalties-draft",
+      "titulo": "Japón prepara sanciones en su ley de IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://www.nippon.com/en/articles/-/58131",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "kenya-ai-guidance-human-approval-agents",
+      "titulo": "Kenia: aprobación humana para pagos de agentes",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "ny-ag-asset-unit-raise-act",
+      "titulo": "Nueva York crea unidad ASSET",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-11-17",
+      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "sap-job-cuts-ai",
+      "titulo": "SAP recortaría 10.000 puestos",
+      "empresa": "SAP",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "xai-grok-bots-multimodel",
+      "titulo": "xAI Grok Bots",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://newsference.com/c/xai-grok-bots-specialized-agent-teams",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "character-ai-bankruptcy-sale-user-data",
+      "titulo": "Character.AI: Disney oferta base US$20M",
+      "empresa": "Character.AI",
+      "fecha_anuncio": "2026-11-27",
+      "url": "https://decrypt.co/380894/character-ai-bankruptcy-disney-users-grief-resources",
+      "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "aws-reinvent-2026-agenda",
+      "titulo": "AWS re:Invent 30 nov-4 dic",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://aws.amazon.com/events/reinvent/",
+      "reportado_en": "informes/2026-11-29"
     }
   ]
 }
