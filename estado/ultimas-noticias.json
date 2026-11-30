@@ -1,70 +1,6 @@
 {
-  "actualizado": "2026-11-29T07:20:00-05:00",
+  "actualizado": "2026-11-30T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "amazon-q3-2026-results",
-      "titulo": "Amazon T3: AWS +39%, backlog US$578.000M",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://www.cnbc.com/2026/10/29/amazon-amzn-q3-earnings-report-2026.html",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "amazon-alexa-devices-oct",
-      "titulo": "Nuevos dispositivos con Alexa+",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://techcrunch.com/2026/10/28/amazon-debuts-the-alexa-photo-frame-and-echo-time-smart-clock-plus-other-upgraded-devices/",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "mistral-large-4-weights-released",
-      "titulo": "Pesos de Mistral Large 4 publicados",
-      "empresa": "Mistral",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://huggingface.co/blog/mistral-large4",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "github-universe-2026",
-      "titulo": "GitHub Universe 2026: Copilot app, Fusion, Projects",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://github.blog/news-insights/company-news/github-universe-2026-evolving-every-layer-of-the-stack/",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "openai-model-spec-five-values",
-      "titulo": "OpenAI Model Spec con cinco valores",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://en.shiftdelete.net/openai-model-spec-update/",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "openai-pro-codex-double-limits",
-      "titulo": "Planes Pro duplican uso de Work y Codex",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "anthropic-legal-artifacts-fin-advisors",
-      "titulo": "Claude for Legal, asesores financieros, SentinelOne",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://www.abajournal.com/news/article/anthropic-raises-the-bar-with-claude-for-legal-artifacts-law-specific-interactive-tools",
-      "reportado_en": "informes/2026-10-30.md"
-    },
-    {
-      "id": "meta-terms-delayed-nov20",
-      "titulo": "Meta aplaza sus términos al 20 nov",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://www.niemanlab.org/2026/10/meta-delays-rollout-of-terms-that-would-allow-broad-scraping-of-news-sites-legal-experts-are-still-skeptical/",
-      "reportado_en": "informes/2026-10-30.md"
-    },
     {
       "id": "openai-raise-cut-20b",
       "titulo": "OpenAI reduce su ronda a US$20.000M",
@@ -2280,6 +2216,102 @@
       "fecha_anuncio": "2026-11-30",
       "url": "https://aws.amazon.com/events/reinvent/",
       "reportado_en": "informes/2026-11-29"
+    },
+    {
+      "id": "gemini-4-argon-carbon-pricing-page-confirmed-dec1",
+      "titulo": "Página oficial confirma: Argon y Carbon duplican precio el 1 dic",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "deepmind-kavukcuoglu-ft-self-improvement",
+      "titulo": "Kavukcuoglu: automejora detrás de Gemini",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "microsoft-365-copilot-ubb-delayed-q3-fy27",
+      "titulo": "Cobro por uso de Copilot Business aplazado a ene-mar 2027",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-11-03",
+      "url": "https://www.computing.co.uk/news-network/2026/microsoft-delays-default-copilot-usage-based-billing-til-dececember",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "aws-reinvent-2026-keynote-schedule",
+      "titulo": "Horarios de keynotes re:Invent; Altman en keynote del CEO",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "anthropic-broadcom-63b-financing",
+      "titulo": "US$63.000M para chips Broadcom de Anthropic",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-10-26",
+      "url": "https://www.khaleejtimes.com/business/wall-street-banks-blackstone-line-up-63-billion-to-finance-broadcom-ai-chips-for-anthropic",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "claude-dwarf-planet-candidate",
+      "titulo": "Aficionados hallan candidato a planeta enano con Claude",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-30-november-2026",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "nvidia-huang-congress-lobbyists-khanna-hassett",
+      "titulo": "Huang contrata cabilderos para el Congreso",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "character-ai-auction-dec1-schedule",
+      "titulo": "Character.AI subasta 1 dic, audiencia 3-4 dic",
+      "empresa": "Character.AI",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://www.thewrap.com/industry-news/tech/disney-character-ai-chatbot-bankruptcy-deal",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "rocket-india-vibe-coding-shutdown",
+      "titulo": "Rocket cierra el 31 dic",
+      "empresa": "Rocket",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "bank-of-england-fsr-ai-financing",
+      "titulo": "Banco de Inglaterra advierte sobre financiación de IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-11-26",
+      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "china-telecom-xing4-1-preview",
+      "titulo": "Xing4.1 Preview con chips Huawei",
+      "empresa": "China Telecom",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
+      "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "mistral-managed-agents-preview",
+      "titulo": "Mistral Managed Agents preview",
+      "empresa": "Mistral",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://aiwire.world/items/58456",
+      "reportado_en": "informes/2026-11-30"
     }
   ]
 }
