@@ -1,70 +1,6 @@
 {
-  "actualizado": "2026-11-30T07:20:00-05:00",
+  "actualizado": "2026-12-01T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "openai-raise-cut-20b",
-      "titulo": "OpenAI reduce su ronda a US$20.000M",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://www.benzinga.com/markets/tech/26/10/62763209/openai-cuts-funding-target-ai-selloff",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "openai-gpt6-rosalind-research",
-      "titulo": "GPT-6 Rosalind Research para Business aprobados",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://help.openai.com/en/articles/11391654-chatgpt-business-release-notes",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "claude-code-cursor-malicious-extension",
-      "titulo": "Extensión falsa de Claude Code en Cursor",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://www.bleepingcomputer.com/news/security/malicious-claude-code-extension-on-cursor-planted-ssh-backdoors/",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "anthropic-ai-for-science-expands",
-      "titulo": "AI for Science se amplía a fundaciones",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://www.anthropic.com/news",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "robots-txt-ai-training-optout",
-      "titulo": "Señal común en robots.txt contra entrenamiento de IA",
-      "empresa": "Varias",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://aiweekly.co/alerts/openai-google-microsoft-anthropic-back-one-ai-opt-out-token",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "apple-overtakes-nvidia",
-      "titulo": "Apple supera a NVIDIA en valor de mercado",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://www.bloomberg.com/news/articles/2026-10-30/apple-overtakes-nvidia-to-become-world-s-most-valuable-company",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "amd-meta-1b",
-      "titulo": "AMD invierte US$1.000M en Meta",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://finance.yahoo.com/technology/ai/articles/amd-meta-advance-strategic-partnership-132000413.html",
-      "reportado_en": "informes/2026-10-31.md"
-    },
-    {
-      "id": "microsoft-copilot-october-roundup",
-      "titulo": "Novedades de Copilot octubre 2026",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/what%E2%80%99s-new-in-microsoft-copilot--october-2026/4568528",
-      "reportado_en": "informes/2026-10-31.md"
-    },
     {
       "id": "apple-intelligence-china-ios-27-3",
       "titulo": "Apple Intelligence en China con Qwen (beta 4 nov)",
@@ -2312,6 +2248,102 @@
       "fecha_anuncio": "2026-11-29",
       "url": "https://aiwire.world/items/58456",
       "reportado_en": "informes/2026-11-30"
+    },
+    {
+      "id": "anthropic-amodei-pace-frontier-part-2-rsi-speed-limit",
+      "titulo": "Amodei: límite de 60-90 días a la mejora recursiva",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "nvidia-compliance-overhaul-nov30",
+      "titulo": "NVIDIA amplía cumplimiento de seguridad nacional",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "aws-amazon-quick-docs-sheets-slides",
+      "titulo": "Amazon Quick Docs, Sheets y Slides",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "amazon-trainium-direct-sales-late-2027",
+      "titulo": "Amazon venderá Trainium desde fines de 2027",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://mlq.ai/news/amazon-readies-trainium-sales-outside-aws-as-reinvent-opens/",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "market-close-nov30-nasdaq-anthropic-nvidia",
+      "titulo": "Cierre 30 nov: Nasdaq +1,45%, ANT +16%",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "adobe-cyber-monday-partial-8-7b",
+      "titulo": "Cyber Monday parcial US$8.700M",
+      "empresa": "Comercio",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-1-2026/",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "google-gemini-notebook-api-mcp",
+      "titulo": "Gemini Notebook API y MCP preview",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3345505_gemini-notebook-lex-notebooklm-a-son-api-et-son-serveur-mcp-claude-chatgpt-ou-encore-cursor-peut-sy-connecter",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "openai-agent-builder-evals-prompts-api-shutdown",
+      "titulo": "OpenAI cierra Agent Builder, Evals y Prompts API",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://techthrum.com/openai-shuts-down-agent-builder-evals-and-its-prompts-api-today/",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "deepseek-v4-preview-open-source",
+      "titulo": "DeepSeek-V4 preview (sin confirmar)",
+      "empresa": "DeepSeek",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://www.limbo.news/en/news/ingested-v54cu",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "mistral-clipstral-multimodal-embed",
+      "titulo": "Mistral Clipstral",
+      "empresa": "Mistral",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "meta-mtia-gen4",
+      "titulo": "Meta MTIA 4ª generación",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-11-29",
+      "url": "https://theindextoday.com/meta-unveils-fourth-generation-of-in-house-ai-chips-as-it-races-to-cut-nvidia-reliance/",
+      "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "coreweave-4-3b-loan-meta-georgia",
+      "titulo": "CoreWeave préstamo US$4.300M",
+      "empresa": "CoreWeave",
+      "fecha_anuncio": "2026-11-30",
+      "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
+      "reportado_en": "informes/2026-12-01"
     }
   ]
 }
