@@ -1,46 +1,6 @@
 {
-  "actualizado": "2026-12-01T07:20:00-05:00",
+  "actualizado": "2026-12-02T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "apple-intelligence-china-ios-27-3",
-      "titulo": "Apple Intelligence en China con Qwen (beta 4 nov)",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://9to5mac.com/2026/10/30/apple-confirms-ios-27-3-beta-is-coming-next-week-with-apple-intelligence-in-china/",
-      "reportado_en": "informes/2026-11-01.md"
-    },
-    {
-      "id": "openai-shared-usage-allowance-dec",
-      "titulo": "ChatGPT y Codex compartirán límite desde diciembre",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-10-31",
-      "url": "https://dev.to/stackversus/chatgpt-and-codex-will-share-one-usage-allowance-from-december-5cki",
-      "reportado_en": "informes/2026-11-01.md"
-    },
-    {
-      "id": "google-connected-apps-platform",
-      "titulo": "Google Connected Apps para Gemini y Búsqueda",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://techcrunch.com/2026/10/28/as-ai-agents-reshape-the-web-google-opens-gemini-and-search-to-more-apps/",
-      "reportado_en": "informes/2026-11-01.md"
-    },
-    {
-      "id": "microsoft-copilot-sdk-rename",
-      "titulo": "GitHub Copilot SDK pasa a Microsoft Copilot SDK",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-10-28",
-      "url": "https://github.blog/changelog/2026-10-28-github-copilot-sdk-is-becoming-microsoft-copilot-sdk/",
-      "reportado_en": "informes/2026-11-01.md"
-    },
-    {
-      "id": "xai-grok-api-watermarks",
-      "titulo": "Marcas de agua en la API de Grok desde 7 nov",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-10-31",
-      "url": "https://phemex.com/news/article/xai-to-embed-invisible-watermarks-in-grok-api-outputs-starting-november-7-102012",
-      "reportado_en": "informes/2026-11-01.md"
-    },
     {
       "id": "anthropic-plans-max-ultra-rename",
       "titulo": "Claude renombra planes: Max US$100 y Ultra US$200",
@@ -2344,6 +2304,94 @@
       "fecha_anuncio": "2026-11-30",
       "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
       "reportado_en": "informes/2026-12-01"
+    },
+    {
+      "id": "aws-reinvent-garman-keynote-ergo-agents-dec1",
+      "titulo": "re:Invent: Amazon Ergo y gobierno de agentes",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "openai-aws-altman-gpt6-cyber-bedrock-dec1",
+      "titulo": "GPT-6 Cyber en Bedrock; Altman en re:Invent",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "huang-house-closed-door-interview-dec1",
+      "titulo": "Huang declara a puerta cerrada en la Cámara",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "adobe-cyber-monday-final-15-6b",
+      "titulo": "Cyber Monday récord US$15.600M",
+      "empresa": "Comercio",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://startupfortune.com/adobe-says-cyber-monday-hit-a-record-156-billion-as-ai-referred-traffic-jumped-91/",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "market-close-dec1-chips-rebound",
+      "titulo": "Cierre 1 dic: chips rebotan",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/wall-street-ends-higher-as-bruised-ai-trade-steadies",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "nvidia-spacex-kyber-galaxy-orbital-dec1",
+      "titulo": "NVIDIA y SpaceX Kyber Galaxy",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "apple-alleges-openai-481-trade-secrets",
+      "titulo": "Apple acusa a OpenAI de robar 481 secretos",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "openai-codex-browser-desktop-control",
+      "titulo": "Codex controla navegador y escritorio",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://www.ai-news-brief.info/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously-2/",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "meta-muse-charm-299-verizon",
+      "titulo": "Meta Muse Charm US$299",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "google-search-personal-agent-2027-report",
+      "titulo": "Google Search como agente personal en 2027 (reporte)",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
+      "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "mufg-aws-ai-partnership",
+      "titulo": "MUFG elige a AWS para IA",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-01",
+      "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
+      "reportado_en": "informes/2026-12-02"
     }
   ]
 }
