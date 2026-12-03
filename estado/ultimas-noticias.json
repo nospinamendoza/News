@@ -1,62 +1,6 @@
 {
-  "actualizado": "2026-12-02T07:20:00-05:00",
+  "actualizado": "2026-12-03T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-plans-max-ultra-rename",
-      "titulo": "Claude renombra planes: Max US$100 y Ultra US$200",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://claude.com/pricing",
-      "reportado_en": "informes/2026-11-02.md"
-    },
-    {
-      "id": "apple-q4-2026-preview",
-      "titulo": "Previa resultados Apple T4 2026 (2 nov)",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://www.macrumors.com/2026/10/06/apple-q4-2026-earnings-nov-2/",
-      "reportado_en": "informes/2026-11-02.md"
-    },
-    {
-      "id": "anthropic-ipo-warren-blackstone",
-      "titulo": "IPO Anthropic: carta de Warren y calificación BB",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-10-30",
-      "url": "https://www.cfodive.com/news/sen-warren-probes-ai-safety-market-risks-anthropic-ipo/873076/",
-      "reportado_en": "informes/2026-11-02.md"
-    },
-    {
-      "id": "microsoft-copilot-usage-billing-dec1",
-      "titulo": "Cobro por uso de Copilot desde 1 dic",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-10-31",
-      "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
-      "reportado_en": "informes/2026-11-02.md"
-    },
-    {
-      "id": "meta-sp-outlook-negative",
-      "titulo": "S&P pone en negativo a Meta",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-10-31",
-      "url": "https://247wallst.com/investing/2026/10/31/sp-says-meta-cant-make-money-from-ai-as-well-as-its-rivals/",
-      "reportado_en": "informes/2026-11-02.md"
-    },
-    {
-      "id": "xai-naacp-lawsuit-continues",
-      "titulo": "Sigue demanda NAACP contra xAI",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-10-31",
-      "url": "https://techcrunch.com/2026/10/31/judge-allows-naacp-lawsuit-over-xai-data-center-pollution-to-move-forward/",
-      "reportado_en": "informes/2026-11-02.md"
-    },
-    {
-      "id": "serval-150m-series-c",
-      "titulo": "Serval US$150M Serie C",
-      "empresa": "Serval",
-      "fecha_anuncio": "2026-10-29",
-      "url": "https://mystartupplaybookpodcast.substack.com/p/startup-pulse-monday-2-november-2026",
-      "reportado_en": "informes/2026-11-02.md"
-    },
     {
       "id": "apple-q4-2026-results",
       "titulo": "Apple T4 FY26: US$114.500M, iPhone +17%, margen a la baja",
@@ -2392,6 +2336,86 @@
       "fecha_anuncio": "2026-12-01",
       "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
       "reportado_en": "informes/2026-12-02"
+    },
+    {
+      "id": "aws-reinvent-swami-data-ai-keynote-dec2",
+      "titulo": "re:Invent día 2: Claude on-premises, Context, Ops Agent",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "aws-ergo-gpt6-cyber-official-confirmation",
+      "titulo": "Confirmación oficial de Ergo; GPT-6 Cyber según Amazon",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "nvidia-teter-house-testimony-dec2",
+      "titulo": "Abogado general de NVIDIA contradice a Huang",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "huang-senate-banking-hearing-preview-dec3",
+      "titulo": "Huang ante el Senado hoy 10:00",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://www.aljazeera.com/news/2026/12/3/nvidias-jensen-huang-to-face-the-us-senate-what-to-know-whats-at-stake",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "characterai-auction-result-dec2",
+      "titulo": "Character.AI vendida a Smirks and Pangs por >US$32M",
+      "empresa": "Character.AI",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://www.financialcontent.com/article/bizwire-2026-12-2-characterai-announces-successful-completion-of-section-363-sales-auction",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "openai-dots-wider-rollout-dec2",
+      "titulo": "Dots llega a más usuarios",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "openai-frontier-demand-study-dec2",
+      "titulo": "Estudio OpenAI: 3,5x consultas a modelos frontera",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://openai.com/index/the-demand-for-frontier-intelligence/",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "openai-salesforce-partnership-expand-dec2",
+      "titulo": "OpenAI y Salesforce amplían alianza",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://openai.com/news",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "pq-crypto-joint-statement-dec2",
+      "titulo": "Declaración conjunta sobre criptografía poscuántica",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+      "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "market-close-dec2-nvidia-slides",
+      "titulo": "Cierre 2 dic: NVIDIA -3%",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://newslantern.com/news/26451/2026-12-03/wall-street-ends-mixed-as-nvidia-weighs-on-the-nasdaq",
+      "reportado_en": "informes/2026-12-03"
     }
   ]
 }
