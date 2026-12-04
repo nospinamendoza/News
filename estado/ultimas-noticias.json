@@ -1,38 +1,6 @@
 {
-  "actualizado": "2026-12-03T07:20:00-05:00",
+  "actualizado": "2026-12-04T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "apple-q4-2026-results",
-      "titulo": "Apple T4 FY26: US$114.500M, iPhone +17%, margen a la baja",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://www.apple.com/newsroom/2026/11/apple-reports-fourth-quarter-results/",
-      "reportado_en": "informes/2026-11-03.md"
-    },
-    {
-      "id": "apple-siri-paid-tier",
-      "titulo": "Siri tendrá acceso de pago para más capacidad de IA",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://www.benzinga.com/markets/tech/26/11/62806242/apple-ai-agents-siri-earnings",
-      "reportado_en": "informes/2026-11-03.md"
-    },
-    {
-      "id": "anthropic-s1a-q3-numbers",
-      "titulo": "S-1/A de Anthropic: ingresos T3 ~US$17.000M y pérdida operativa",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://fortune.com/2026/11/02/anthropics-growth-slowed-and-costs-jumped-in-the-third-quarter-updated-ipo-filing-shows/",
-      "reportado_en": "informes/2026-11-03.md"
-    },
-    {
-      "id": "openai-chat-work-tabs-merge",
-      "titulo": "ChatGPT une pestañas Chat y Work",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://www.croma.com/unboxed/openai-merges-chatgpt-chat-work-tabs",
-      "reportado_en": "informes/2026-11-03.md"
-    },
     {
       "id": "apple-ios-27-3-beta-china-live",
       "titulo": "Beta iOS 27.3 con Apple Intelligence en China",
@@ -2416,6 +2384,94 @@
       "fecha_anuncio": "2026-12-02",
       "url": "https://newslantern.com/news/26451/2026-12-03/wall-street-ends-mixed-as-nvidia-weighs-on-the-nasdaq",
       "reportado_en": "informes/2026-12-03"
+    },
+    {
+      "id": "huang-senate-banking-hearing-outcome-dec3",
+      "titulo": "Huang ante el Senado: 3,5 h, Warren pide remisión penal",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "nvidia-a800-chinese-satellite-iran-dec3",
+      "titulo": "Chips A800 en satélite chino vendido a Irán",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://aiweekly.co/alerts/nvidia-a800s-trained-chinese-satellite-ai-later-sold-to-iran",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "market-close-dec3-nasdaq-up-nvidia-down-ant-record",
+      "titulo": "Cierre 3 dic: ANT récord US$121,04",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-rises-8percent-closing-above-111point50-debut-price-.html",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "aws-reinvent-technical-keynote-dec3",
+      "titulo": "re:Invent día 3: keynote técnica",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://dev.to/aws-builders/aws-reinvent-2026-day-4-sre-lessons-from-inside-aws-operations-3ek",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "uk-mps-metr-anthropic-deadline-dec4",
+      "titulo": "Plazo del Parlamento británico a Anthropic (METR)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://dealroom.co/news/176916-uk-mps-give-anthropic-until-december-4-to-unredact-metr-s-ai-acceleratio/",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "openai-neptune-acquisition-dec3",
+      "titulo": "OpenAI compraría Neptune.ai",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://aiweekly.co/alerts/openai-buys-ml-ops-startup-neptuneai-in-sub-400m-stock-deal",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "anthropic-opus-5-5-frontiercs2-dec3",
+      "titulo": "Opus 5.5 lidera FrontierCS 2",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://aiweekly.co/alerts/claude-opus-55-tops-berkeleys-frontiercs-2-at-28-of-48",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "perplexity-agent-attack-postmortem-dec2",
+      "titulo": "Perplexity: ataque de agente autónomo",
+      "empresa": "Perplexity",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://aiweekly.co/alerts/perplexity-repels-two-week-autonomous-agent-hunting-bedrock-keys",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "google-georgia-data-center-17b-dec3",
+      "titulo": "Google: centro de datos US$17.000M en Georgia",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://aiweekly.co/alerts/google-commits-17b-to-columbia-county-georgia-data-center",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "google-gemini-4-live-translate-dec2",
+      "titulo": "Gemini 4 Live y Live Translate (sin confirmar)",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://aiweekly.co/alerts/google-ships-gemini-4-live-at-0023min-with-039s-audio-latency-claims-35x-cost",
+      "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "sanders-ai-national-emergency-dec2",
+      "titulo": "Sanders: IA emergencia nacional",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://aiweekly.co/alerts/bernie-sanders-declares-ai-national-emergency-in-us-senate-speech",
+      "reportado_en": "informes/2026-12-04"
     }
   ]
 }
