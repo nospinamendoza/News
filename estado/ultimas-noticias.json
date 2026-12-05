@@ -1,54 +1,6 @@
 {
-  "actualizado": "2026-12-04T07:20:00-05:00",
+  "actualizado": "2026-12-05T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "apple-ios-27-3-beta-china-live",
-      "titulo": "Beta iOS 27.3 con Apple Intelligence en China",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://9to5mac.com/2026/11/03/ios-27-3-brings-apple-intelligence-features-to-china/",
-      "reportado_en": "informes/2026-11-04.md"
-    },
-    {
-      "id": "anthropic-text-watermark",
-      "titulo": "Marca de agua de texto en la API de Claude",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/text-watermark",
-      "reportado_en": "informes/2026-11-04.md"
-    },
-    {
-      "id": "anthropic-message-threads-beta",
-      "titulo": "Message threads en beta en la API de Claude",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://platform.claude.com/docs/en/build-with-claude/message-threads",
-      "reportado_en": "informes/2026-11-04.md"
-    },
-    {
-      "id": "anthropic-ipo-valuation-push",
-      "titulo": "Inversionistas piden valorar Anthropic en US$1,5-1,6 billones",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://investinglive.com/stocks/wsj-anthropic-ipo-investors-push-for-lower-1-5-trillion-valuation-after-tech-selloff/",
-      "reportado_en": "informes/2026-11-04.md"
-    },
-    {
-      "id": "anthropic-mythos-5-5-rumor",
-      "titulo": "Rumor: Claude Mythos 5.5",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-01",
-      "url": "https://www.testingcatalog.com/anthropic-prepares-to-release-claude-mythos-5-5-model/",
-      "reportado_en": "informes/2026-11-04.md"
-    },
-    {
-      "id": "gemini-enterprise-salesforce-ga",
-      "titulo": "Gemini Enterprise conecta con Salesforce (GA)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://cloud.google.com/gemini/enterprise/docs/release-notes",
-      "reportado_en": "informes/2026-11-04.md"
-    },
     {
       "id": "openai-pierre-acquisition",
       "titulo": "OpenAI comprará Pierre Computer Company",
@@ -2472,6 +2424,134 @@
       "fecha_anuncio": "2026-12-02",
       "url": "https://aiweekly.co/alerts/bernie-sanders-declares-ai-national-emergency-in-us-senate-speech",
       "reportado_en": "informes/2026-12-04"
+    },
+    {
+      "id": "anthropic-refuses-unredacted-metr-uk-parliament-dec4",
+      "titulo": "Anthropic no entrega informe METR sin tachaduras",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "market-close-dec4-chip-selloff-nvidia-down-7-8",
+      "titulo": "Cierre 4 dic: chips -6,4%, NVIDIA -7,8%",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-04",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "openai-misses-q4-revenue-target-wsj-dec3-4",
+      "titulo": "OpenAI ~20% bajo su meta de ingresos (WSJ)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://www.thehindubusinessline.com/info-tech/openai-falls-short-of-internal-fourth-quarter-revenue-targets-report-says/article71776076.ece",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "anthropic-joins-nasdaq-100-dec21",
+      "titulo": "Anthropic al Nasdaq-100 el 21 dic (por confirmar)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://www.cnbc.com/2026/12/03/anthropic-will-join-the-nasdaq-100-on-dec-21.html",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "warren-huang-criminal-referral-process-dec4",
+      "titulo": "Warren inicia remisión de Huang; Lutnick 17 dic",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.cnbc.com/2026/12/04/jensen-huang-hearing-nvidia-tech-download.html",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "google-gemini-4-live-official-confirmation-dec2",
+      "titulo": "Gemini 4 Live y Live Translate confirmados",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-02",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "google-medgemma-2-dec4",
+      "titulo": "MedGemma 2",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://siliconangle.com/2026/12/04/google-unveils-medgemma-2-to-power-ai-agents-in-healthcare/",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "anthropic-wellbeing-study-terraform",
+      "titulo": "Estudio de bienestar de Anthropic",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.anthropic.com/research/wellbeing-ai-use",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "openai-california-chatgpt-enterprise-dec4",
+      "titulo": "ChatGPT Enterprise para agencias de California",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.unite.ai/openai-announces-chatgpt-enterprise-discounts-for-california-agencies/",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "gpt-6-2-astra-aisi-cyber-range",
+      "titulo": "GPT-6.2 Astra supera prueba cibernética del AISI",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://thenextweb.com/news/gpt-6-2-astra-aisi-zero-energy-cyber-range-ncsc",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "doordash-ai-assisted-breach-dec4",
+      "titulo": "DoorDash: robo de datos con IA",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-04/doordash-says-ai-used-to-hack-customers-in-us-canada-australia",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "cognition-3b-round-78b-dec3-4",
+      "titulo": "Cognition levantaría US$3.000M",
+      "empresa": "Cognition",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://thenextweb.com/news/cognition-3b-round-78b-valuation-devin",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "minimax-m4-dec3-4",
+      "titulo": "MiniMax M4",
+      "empresa": "MiniMax",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.unite.ai/minimax-shares-rally-after-m4-release-but-finish-below-intraday-peak/",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "qwen4-35b-a3b-open-dec3-4",
+      "titulo": "Qwen4-35B-A3B",
+      "empresa": "Alibaba",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "mistral-crashtral-dec3-4",
+      "titulo": "Mistral Crashtral",
+      "empresa": "Mistral",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.marktechpost.com/2026/12/04/mistral-crashtral-crash-simulation-foundation-model/",
+      "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "deepseek-may-limit-open-source-dec3",
+      "titulo": "DeepSeek podría limitar lanzamientos abiertos",
+      "empresa": "DeepSeek",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
+      "reportado_en": "informes/2026-12-05"
     }
   ]
 }
