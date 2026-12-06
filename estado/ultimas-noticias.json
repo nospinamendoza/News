@@ -1,54 +1,6 @@
 {
-  "actualizado": "2026-12-05T07:20:00-05:00",
+  "actualizado": "2026-12-06T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "openai-pierre-acquisition",
-      "titulo": "OpenAI comprará Pierre Computer Company",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-04",
-      "url": "https://openai.com/index/openai-to-acquire-pierre/",
-      "reportado_en": "informes/2026-11-05.md"
-    },
-    {
-      "id": "github-copilot-xcode-preview",
-      "titulo": "Copilot en el asistente de Xcode",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-04",
-      "url": "https://github.blog/changelog/2026-11-04-github-copilot-is-now-available-in-xcodes-coding-assistant/",
-      "reportado_en": "informes/2026-11-05.md"
-    },
-    {
-      "id": "github-copilot-jetbrains-air",
-      "titulo": "Copilot en JetBrains Air",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://github.blog/changelog/2026-11-03-github-copilot-is-now-available-in-jetbrains-air/",
-      "reportado_en": "informes/2026-11-05.md"
-    },
-    {
-      "id": "nvidia-china-49-cap",
-      "titulo": "NVIDIA limita a 49% clientes chinos en nubes",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://finance.yahoo.com/technology/articles/nvidia-tells-cloud-clients-cap-073914242.html",
-      "reportado_en": "informes/2026-11-05.md"
-    },
-    {
-      "id": "gemini-agent-platform-tuned-global-ga",
-      "titulo": "Gemini ajustado en endpoints globales (GA)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-02",
-      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
-      "reportado_en": "informes/2026-11-05.md"
-    },
-    {
-      "id": "thermit-seed",
-      "titulo": "Thermit ronda semilla",
-      "empresa": "Thermit",
-      "fecha_anuncio": "2026-11-04",
-      "url": "https://en.wowtale.net/2026/11/04/235859/",
-      "reportado_en": "informes/2026-11-05.md"
-    },
     {
       "id": "anthropic-personal-finance-beta",
       "titulo": "Claude Personal Finance (beta, EE. UU.)",
@@ -2552,6 +2504,78 @@
       "fecha_anuncio": "2026-12-03",
       "url": "https://www.bloomberg.com/news/articles/2026-12-03/deepseek-may-limit-open-source-releases-citing-safety-issues",
       "reportado_en": "informes/2026-12-05"
+    },
+    {
+      "id": "nvidia-10q-late-notice-material-weaknesses-dec4",
+      "titulo": "NVIDIA: 10-Q atrasado y debilidades materiales",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://www.axios.com/2026/12/04/nvidia-jensen-huang-scandal-10q",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "nvidia-lutnick-senate-banking-dec17-subpoena",
+      "titulo": "Lutnick ante el Senado el 17 dic",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-03",
+      "url": "https://thenextweb.com/news/lutnick-nvidia-senate-banking-17-december-sworn-interview",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "nvidia-huang-transcript-and-house-intel-hearing-dec10",
+      "titulo": "Transcripción de Huang y audiencia del 10 dic (sin confirmar)",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-06",
+      "url": "https://dailyai.report/archive/2026-12-06",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "youtube-ai-music-payouts-voice-detection-dec4",
+      "titulo": "YouTube excluye música 100% IA de pagos y detecta voces",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://blog.youtube/news-and-events/youtube-ai-music-artist-protections/",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "mi6-metreweli-doha-forum-ai-risks",
+      "titulo": "Jefa del MI6 advierte riesgos de la IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-06",
+      "url": "https://manilatimes.net/2026/12/06/world/americas-emea/british-spy-chief-warns-of-ais-catastrophic-risks-and-cyber-disruption-ahead/2484369",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "nsa-openai-anthropic-crypto-flaws-bitcoin-dec5-6",
+      "titulo": "Debilidades de cifrado y caída de Bitcoin (sin confirmar)",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-05",
+      "url": "https://dailyai.report/archive/2026-12-06",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "fbi-artex-china-cia-fbi-breach",
+      "titulo": "Artex atribuido a China en CIA y FBI (sin confirmar)",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-06",
+      "url": "https://dailyai.report/archive/2026-12-06",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "openai-raw-story-copyright-second-circuit",
+      "titulo": "Raw Story vs OpenAI revivida",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-05",
+      "url": "https://dailyai.report/archive/2026-12-06",
+      "reportado_en": "informes/2026-12-06"
+    },
+    {
+      "id": "amazon-chronos-3-open",
+      "titulo": "Amazon Chronos-3",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-05",
+      "url": "https://ai.info/daily/2026-12-06",
+      "reportado_en": "informes/2026-12-06"
     }
   ]
 }
