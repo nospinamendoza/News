@@ -1,46 +1,6 @@
 {
-  "actualizado": "2026-12-07T07:20:00-05:00",
+  "actualizado": "2026-12-08T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "chip-rebound-1106",
-      "titulo": "Rebote de chips el 6 nov",
-      "empresa": "Varias",
-      "fecha_anuncio": "2026-11-06",
-      "url": "https://finance.yahoo.com/markets/article/nvidia-amd-micron-sandsik-lead-chip-sector-higher-134336542.html",
-      "reportado_en": "informes/2026-11-07.md"
-    },
-    {
-      "id": "anthropic-ipo-roadshow-next-week",
-      "titulo": "IPO Anthropic: roadshow próxima semana, precio ~19-20 nov",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-06",
-      "url": "https://financefeeds.com/anthropic-ipo-roadshow-looms-with-no-price-range/",
-      "reportado_en": "informes/2026-11-07.md"
-    },
-    {
-      "id": "anthropic-enterprise-spend-tags",
-      "titulo": "Claude Enterprise: gasto por etiquetas de proyecto",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-06",
-      "url": "https://support.claude.com/en/articles/12138966-release-notes",
-      "reportado_en": "informes/2026-11-07.md"
-    },
-    {
-      "id": "qwen4-teaser",
-      "titulo": "Teaser de Qwen 4",
-      "empresa": "Alibaba",
-      "fecha_anuncio": "2026-11-06",
-      "url": "https://x.com/AGTPinsights/status/2118687517108994450",
-      "reportado_en": "informes/2026-11-07.md"
-    },
-    {
-      "id": "future-secure-ai-80m",
-      "titulo": "Future Secure AI US$80M",
-      "empresa": "Future Secure AI",
-      "fecha_anuncio": "2026-11-06",
-      "url": "https://www.startupdaily.net/topic/funding/future-secure-ai-raises-us80-million-for-ai-co-workers/",
-      "reportado_en": "informes/2026-11-07.md"
-    },
     {
       "id": "gemini-enterprise-code-assist-end-2027",
       "titulo": "Fin de Code Assist incluido en GE Standard/Plus (31 mar 2027)",
@@ -2584,6 +2544,142 @@
       "fecha_anuncio": "2026-12-06",
       "url": "https://neurips.cc/Conferences/2026/Dates",
       "reportado_en": "informes/2026-12-07"
+    },
+    {
+      "id": "eu-dma-designates-aws-azure-cloud-gatekeepers-dec8",
+      "titulo": "UE designa a AWS y Azure gatekeepers de la nube (DMA)",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://digital-markets-act.ec.europa.eu/commission-designates-amazons-and-microsofts-cloud-services-under-digital-markets-act-2026-12-08_en",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "nyt-sues-xai-spacexsi-grok-training-dec7",
+      "titulo": "NYT demanda a xAI por Grok",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://thenextweb.com/news/nyt-sues-spacexsi-grok-ai-training",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "nvidia-teter-transcript-contradicts-huang-dec7",
+      "titulo": "Transcripción de Teter contradice a Huang",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://www.cbsnews.com/news/tim-teter-nvidia-general-counsel-house-transcript-jensen-huang-china/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "nvidia-mellanox-secret-beijing-deal-deepseek-dec7",
+      "titulo": "Acuerdo no público de NVIDIA con China (Mellanox)",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "microsoft-hyenas-agents-windows-cves-dec8",
+      "titulo": "Microsoft Hyenas: 266 vulnerabilidades",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://www.helpnetsecurity.com/2026/12/08/microsoft-ai-finds-windows-vulnerabilities/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "github-copilot-fusion-ga-dec7",
+      "titulo": "GitHub Copilot Fusion GA",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://www.vibeleaderboard.ai/articles/github-copilot-fusion-ga-routes-each-turn-across-models",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "openai-moves-to-dismiss-tumbler-ridge-lawsuits-dec7",
+      "titulo": "OpenAI pide desestimar demandas Tumbler Ridge",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "nyc-schools-disable-gemini-dec7",
+      "titulo": "Escuelas de NYC desactivan Gemini",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "slotkin-ai-moratorium-proposal-dec7",
+      "titulo": "Slotkin propone moratoria de IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://www.michiganpublic.org/politics-government/2026-12-07/elissa-slotkin-ai-moratorium",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "california-assure-act-frontier-auditors-dec7",
+      "titulo": "California Assure Act (sin confirmar)",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://chipdispatch.com/articles/california-assure-act-would-put-auditors-inside-ai-labs",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "jane-street-coreweave-3b-dec7",
+      "titulo": "Jane Street invierte US$3.000M en CoreWeave",
+      "empresa": "CoreWeave",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-07/jane-street-invests-an-additional-3-billion-in-coreweave",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "white-circle-60m-series-a-dec8",
+      "titulo": "White Circle US$60M",
+      "empresa": "Startups",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://tech.eu/2026/12/08/white-circle-raises-60m-at-a-500m-valuation-to-build-a-control-layer-for-ai",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "cognition-devin-red-teaming-mythos-dec7",
+      "titulo": "Cognition Devin Red Teaming",
+      "empresa": "Cognition",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://alphasignal.ai/news/cognition-s-devin-red-teaming-hunts-live-vulnerabilities-and-writes-the-fixes",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "instinct-doordash-agent-orders-dec7",
+      "titulo": "Instinct y DoorDash: pedidos con agentes",
+      "empresa": "Startups",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "cohere-transcribe-2-open-dec7",
+      "titulo": "Cohere Transcribe 2",
+      "empresa": "Cohere",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://techcrunch.com/2026/12/07/cohere-updates-its-open-source-transcription-model-launches-a-nano-version/",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "cerebras-brazil-scala-32mw-dec7",
+      "titulo": "Cerebras en São Paulo",
+      "empresa": "Cerebras",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://i10x.ai/news/cerebras-brazil-data-center-sao-paulo-scala-ai-inference-32-mw",
+      "reportado_en": "informes/2026-12-08"
+    },
+    {
+      "id": "tesla-spacex-merger-called-off-dec7",
+      "titulo": "Tesla y SpaceX cancelan fusión",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-12-07",
+      "url": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
+      "reportado_en": "informes/2026-12-08"
     }
   ]
 }
