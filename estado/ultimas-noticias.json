@@ -1,70 +1,6 @@
 {
-  "actualizado": "2026-12-09T07:20:00-05:00",
+  "actualizado": "2026-12-10T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-gas-generators-3-4b",
-      "titulo": "Anthropic y generadores a gas US$3.400M (OnePWR)",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-08",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-monday-november-9-2026/",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "amazon-alexa-text-shopping",
-      "titulo": "Alexa Shopping por mensaje de texto",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-08",
-      "url": "https://www.aboutamazon.com/news/retail/alexa-for-shopping-text-to-shop",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "deepseek-agent-platform-1-54m",
-      "titulo": "DeepSeek: 1,54M usuarios diarios en agentes",
-      "empresa": "DeepSeek",
-      "fecha_anuncio": "2026-11-08",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-08/deepseek-s-ai-agent-platform-hits-1-54-million-daily-users",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "tencent-hy4",
-      "titulo": "Tencent Hy4 modelo abierto",
-      "empresa": "Tencent",
-      "fecha_anuncio": "2026-11-04",
-      "url": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "apple-siri-agentic-2027-rumor",
-      "titulo": "Rumor: Siri más agente desde 2027",
-      "empresa": "Apple",
-      "fecha_anuncio": "2026-11-08",
-      "url": "https://www.macrumors.com/2026/11/08/siri-ai-rumored-to-become-more-agentic/",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "openai-hacktron-datacenters",
-      "titulo": "OpenAI: Hacktron y expansión de centros de datos",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-06",
-      "url": "https://www.reuters.com/business/retail-consumer/openai-press-ahead-with-data-center-expansion-despite-midterm-sweep-cfo-tells-2026-11-06/",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "trump-ai-guardrails",
-      "titulo": "Trump abierto a límites de seguridad para IA",
-      "empresa": "Gobierno EE. UU.",
-      "fecha_anuncio": "2026-11-09",
-      "url": "https://www.reuters.com/world/trump-says-ai-risks-can-be-managed-signals-openness-guardrails-2026-11-09/",
-      "reportado_en": "informes/2026-11-09.md"
-    },
-    {
-      "id": "deepmind-weathernext-cyclones",
-      "titulo": "DeepMind WeatherNext Cyclones",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-08",
-      "url": "https://deepmind.google/blog/weathernext-ai-model-achieves-breakthrough-in-forecasting-cyclones",
-      "reportado_en": "informes/2026-11-09.md"
-    },
     {
       "id": "anthropic-fable-mythos-5-2",
       "titulo": "Claude Fable 5.2 y Mythos 5.2",
@@ -2704,6 +2640,118 @@
       "fecha_anuncio": "2026-12-08",
       "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-december-8-2026/",
       "reportado_en": "informes/2026-12-09"
+    },
+    {
+      "id": "fed-hike-dec9-4-00-4-25",
+      "titulo": "Fed sube tasas a 4,00%-4,25%",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "wall-street-close-dec9-flat",
+      "titulo": "Cierre 9 dic plano; chips rebotan",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://live.euronext.com/en/financial-news/us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-after-hours",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "nvidia-10q-filed-dec9",
+      "titulo": "NVIDIA presenta 10-Q con debilidades materiales",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://www.sec.gov/Archives/edgar/data/0001045810/000104581026000101/nvda-20261025.htm",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "nvidia-huang-house-intel-dec10-unconfirmed",
+      "titulo": "Corrección: audiencia Huang Comité Inteligencia 10 dic sin confirmar",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://www.opb.org/article/2026/12/02/nvidia-ceo-tells-congress-he-didn-t-compromise-national-security/",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "gemini-glasses-on-sale-dec10",
+      "titulo": "Gafas con Gemini a la venta",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-collections-pre-order/",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "google-nano-banana-3-gemini-notebook",
+      "titulo": "Nano Banana 3 y Gemini Notebook cómics",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://9to5google.com/2026/12/08/gemini-notebook-redesign/",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "intuit-quickbooks-in-claude-dec8",
+      "titulo": "QuickBooks dentro de Claude",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://www.pymnts.com/news/artificial-intelligence/2026/intuit-and-anthropic-enable-businesses-to-use-quickbooks-within-claude/",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "anthropic-dwarf-planet-method-post",
+      "titulo": "Anthropic publica método del planeta enano",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "anthropic-social-science-rct-960",
+      "titulo": "Estudio Claude Code con 960 investigadores",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://www.anthropic.com/research/social-science-rct",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "meta-muse-ember-1-1",
+      "titulo": "Meta Muse Ember 1.1",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://artificialanalysis.ai/articles/muse-ember-1-1",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "canva-cora-agent",
+      "titulo": "Canva Cora agente de diseño",
+      "empresa": "Canva",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://www.canva.com/newsroom/news/cora-ai-creative-partner/",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "alibaba-happywan-video",
+      "titulo": "Alibaba HappyWan video 45 s",
+      "empresa": "Alibaba",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://technode.com/2026/12/08/alibaba-launches-happywan-video-model-with-45-second-generation-and-70-reference-inputs/",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "roblox-build-ai-games",
+      "titulo": "Roblox Build juegos con IA",
+      "empresa": "Roblox",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://www.theverge.com/games/1051753/roblox-build-ai-game-making-tool-us",
+      "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "mecka-126m-bites-6m",
+      "titulo": "Mecka US$126M y Bites US$6M",
+      "empresa": "Startups",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
+      "reportado_en": "informes/2026-12-10"
     }
   ]
 }
