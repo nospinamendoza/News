@@ -1,54 +1,6 @@
 {
-  "actualizado": "2026-12-10T07:20:00-05:00",
+  "actualizado": "2026-12-11T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-fable-mythos-5-2",
-      "titulo": "Claude Fable 5.2 y Mythos 5.2",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-09",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "reportado_en": "informes/2026-11-10.md"
-    },
-    {
-      "id": "anthropic-ipo-roadshow-price-range",
-      "titulo": "Roadshow IPO Anthropic: US$70-78 por acción",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-10",
-      "url": "https://www.cnbc.com/2026/11/10/anthropic-sets-price-range-of-70-to-78-in-upcoming-ipo.html",
-      "reportado_en": "informes/2026-11-10.md"
-    },
-    {
-      "id": "openai-11b-initial-close",
-      "titulo": "OpenAI cierra US$11.000M iniciales",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-09",
-      "url": "https://channelinsider.com/channel-business/news-openai-11-billion-funding-channel-partners",
-      "reportado_en": "informes/2026-11-10.md"
-    },
-    {
-      "id": "web-summit-2026",
-      "titulo": "Web Summit 2026: robots y delegación china",
-      "empresa": "Varias",
-      "fecha_anuncio": "2026-11-09",
-      "url": "https://www.euronews.com/2026/11/09/web-summit-2026-in-lisbon-highlights-record-china-presence-and-robot-speakers-debut",
-      "reportado_en": "informes/2026-11-10.md"
-    },
-    {
-      "id": "microsoft-copilot-chat-fair-use",
-      "titulo": "Límites de uso justo en Copilot Chat",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-09",
-      "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-november",
-      "reportado_en": "informes/2026-11-10.md"
-    },
-    {
-      "id": "coframe-25m",
-      "titulo": "Coframe US$25M Serie A",
-      "empresa": "Coframe",
-      "fecha_anuncio": "2026-11-09",
-      "url": "https://unite.ai/coframe-raises-25m-series-a-bringing-total-funding-to-35m",
-      "reportado_en": "informes/2026-11-10.md"
-    },
     {
       "id": "coreweave-q3-2026",
       "titulo": "CoreWeave T3: US$3.661M, backlog US$132.500M",
@@ -2752,6 +2704,94 @@
       "fecha_anuncio": "2026-12-08",
       "url": "https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/",
       "reportado_en": "informes/2026-12-10"
+    },
+    {
+      "id": "google-gemini-agent-enterprise-global-dec9",
+      "titulo": "Agente Gemini global en Gemini Enterprise con Claude Opus/Sonnet 5.5",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "google-nano-banana-3-official-dec8",
+      "titulo": "Nano Banana 3 confirmado oficialmente",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "broadcom-q4-fy2026-results-dec9",
+      "titulo": "Broadcom T4 FY2026: US$35.440M (+97%)",
+      "empresa": "Broadcom",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://finviz.com/news/431954/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026-financial-results-and-quarterly-dividend",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "anthropic-risk-report-update-dec10",
+      "titulo": "Anthropic actualiza evaluaciones de riesgo del Informe de agosto",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://www.anthropic.com/news",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "chatgpt-old-voices-retired-dec11",
+      "titulo": "ChatGPT retira voces Avanzada y Estándar",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-11",
+      "url": "https://help.openai.com/en/articles/20001638",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "neurips-2026-best-papers-nemotron-cascade",
+      "titulo": "NeurIPS 2026 mejores artículos; Nemotron-Cascade",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-08",
+      "url": "https://www.techtimes.com/articles/332337/20261208/neurips-2026-best-paper-report-nvidia-14b-model-beats-its-671b-teacher-5-14-benchmarks.htm",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "rivian-claude-gpt-live-rap1",
+      "titulo": "Rivian integra Claude y GPT-Live",
+      "empresa": "Rivian",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://theverge.com/transportation/1052679/rivian-openai-anthropic-ai-rap1-chip-production",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "ai-attacks-us-unemployment-systems",
+      "titulo": "Ataques con IA a sistemas de desempleo de EE. UU.",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://aiweekly.co/alerts/ai-attacks-hit-17-us-state-unemployment-systems-7-go-offline",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "google-ai-ultra-gemini4-coding-agents",
+      "titulo": "AI Ultra: cuota Gemini 4 en siete agentes de programación",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://aiweekly.co/alerts/google-ai-ultra-adds-gemini-4-allowance-in-seven-coding-agents",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "apple-app-store-2026-chatgpt-gemini",
+      "titulo": "ChatGPT n.º 1 y Gemini n.º 2 en App Store EE. UU. 2026",
+      "empresa": "OpenAI/Google",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://aiweekly.co/alerts/chatgpt-tops-apples-us-iphone-free-chart-for-second-year",
+      "reportado_en": "informes/2026-12-11"
+    },
+    {
+      "id": "meta-universal-brain-model",
+      "titulo": "Meta Universal Brain Model",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://aiweekly.co/alerts/meta-opens-universal-brain-model-one-encoder-for-five-modalities",
+      "reportado_en": "informes/2026-12-11"
     }
   ]
 }
