@@ -1,78 +1,6 @@
 {
-  "actualizado": "2026-12-12T07:20:00-05:00",
+  "actualizado": "2026-12-13T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "google-gemini-4-carbon-ga",
-      "titulo": "Gemini 4 Carbon disponible para pago y Ultra",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-10",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-carbon-now-available/",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "google-gemini-for-healthcare",
-      "titulo": "Gemini for Healthcare (vista previa)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-10",
-      "url": "https://www.googlecloudpresscorner.com/2026-11-10-Google-Cloud-Launches-Gemini-for-Healthcare",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "anthropic-sheets-whiteboards-data",
-      "titulo": "Claude Sheets, Whiteboards y Data",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-10",
-      "url": "https://claude.com/resources/articles/more-ways-to-work-with-claude-sheets-whiteboards-and-interactive-connectors",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "anthropic-ipo-oversubscribed",
-      "titulo": "IPO Anthropic con demanda fuerte",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-11",
-      "url": "https://www.anthropic.com/news/roadshow-launch",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "qwen4-max-preview",
-      "titulo": "Qwen4-Max en vista previa",
-      "empresa": "Alibaba",
-      "fecha_anuncio": "2026-11-11",
-      "url": "https://help.aliyun.com/en/model-studio/qwen4-max-preview",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "openai-odessia-acquisition",
-      "titulo": "OpenAI compra Odessia",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-10",
-      "url": "https://techcrunch.com/2026/11/10/openai-acquires-odessia-travel-startup-created-by-sonder-founder/",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "nvidia-board-investigation",
-      "titulo": "Junta de NVIDIA investiga a su director ejecutivo",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-08",
-      "url": "https://nvidianews.nvidia.com/news/statement-from-nvidia-board-of-directors",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "adobe-agents-mcp",
-      "titulo": "Adobe agentes y servidor MCP",
-      "empresa": "Adobe",
-      "fecha_anuncio": "2026-11-10",
-      "url": "https://techcrunch.com/2026/11/10/adobe-adds-more-ai-to-its-products-and-launches-an-mcp/",
-      "reportado_en": "informes/2026-11-12.md"
-    },
-    {
-      "id": "anthropic-usage-reset",
-      "titulo": "Reinicio gratuito de límites de Claude",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-11",
-      "url": "https://x.com/ClaudeDevs/status/2120275296637321476",
-      "reportado_en": "informes/2026-11-12.md"
-    },
     {
       "id": "nvidia-huang-resigns",
       "titulo": "Jensen Huang deja la dirección de NVIDIA; Kress interina",
@@ -2768,6 +2696,78 @@
       "fecha_anuncio": "2026-12-11",
       "url": "https://www.npr.org/2026/12/11/nx-s1-6071977/government-funding-shutdown-deadline-senate-vote",
       "reportado_en": "informes/2026-12-12"
+    },
+    {
+      "id": "openai-gpt-6-3-astra-dec11",
+      "titulo": "OpenAI lanza GPT-6.3 Astra",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-11",
+      "url": "https://www.cnbc.com/2026/12/11/openai-announces-gpt-6point3-astra-its-latest-ai-model.html",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "anthropic-risk-update-details-dec10",
+      "titulo": "Anthropic: Model 7, riesgo I+D 'incierto', preentrenamiento a enero 2027",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://siliconangle.com/2026/12/11/anthropic-shares-ai-risk-update-based-on-data-from-internal-model-7",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "nasdaq-100-reconstitution-dec11-official",
+      "titulo": "Nasdaq confirma Anthropic en Nasdaq-100 el 21 dic; sale CoreWeave",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-11",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "nscale-financing-q1-2027-followup",
+      "titulo": "Nscale: financiación en T1 2027; FT: Anthropic podría retirarse",
+      "empresa": "Anthropic/Nscale",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://techcrunch.com/2026/12/10/nscales-anthropic-data-center-on-hold-as-nvidias-austerity-bites/",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "deepseek-shanghai-ipo-250b-dec10",
+      "titulo": "DeepSeek planea OPV en Shanghái a ~US$250.000M",
+      "empresa": "DeepSeek",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://www.bloomberg.com/news/articles/2026-12-10/deepseek-plans-ipo-at-250-billion-valuation-reuters-reports",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "cma-meta-whatsapp-ai-agents-dec9",
+      "titulo": "CMA investiga a Meta por bloquear agentes de IA en WhatsApp",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-09",
+      "url": "https://dig.watch/updates/uk-cma-investigates-whatsapp-ai-agent",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "bfl-mimic-robotics-dec10",
+      "titulo": "Black Forest Labs compra mimic robotics",
+      "empresa": "Black Forest Labs",
+      "fecha_anuncio": "2026-12-10",
+      "url": "https://tech.eu/2026/12/10/black-forest-labs-buys-mimic-robotics-in-a-nine-figure-deal/",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "characterai-ombudsman-dec11",
+      "titulo": "Character.AI: informe del defensor de privacidad",
+      "empresa": "Character.AI",
+      "fecha_anuncio": "2026-12-11",
+      "url": "https://www.inc.com/sam-blum/character-ai-bankruptcy-sale-could-include-21-million-users-chat-histories-state-ags-warn/91443786",
+      "reportado_en": "informes/2026-12-13"
+    },
+    {
+      "id": "trump-signs-cr-dec12",
+      "titulo": "Trump firma prórroga hasta 19 mar 2027",
+      "empresa": "Gobierno EE. UU.",
+      "fecha_anuncio": "2026-12-12",
+      "url": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+      "reportado_en": "informes/2026-12-13"
     }
   ]
 }
