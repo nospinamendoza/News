@@ -1,86 +1,6 @@
 {
-  "actualizado": "2026-12-14T07:20:00-05:00",
+  "actualizado": "2026-12-15T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "google-gemini-4-hydrogen",
-      "titulo": "Gemini 4 Hydrogen",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-12",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "openai-chatgpt-wallet",
-      "titulo": "ChatGPT Wallet para agentes",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://www.androidauthority.com/chatgpt-wallet-3735154/",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "nonprofits-sue-frontier-labs",
-      "titulo": "ONG demandan a 5 laboratorios para frenar IA avanzada",
-      "empresa": "Varias",
-      "fecha_anuncio": "2026-11-12",
-      "url": "https://justsecurity.org/164494/nonprofits-lawsuit-freeze-frontier-ai-development",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "microsoft-365-outage-nov12",
-      "titulo": "Caída global de Microsoft 365",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-12",
-      "url": "https://qz.com/microsoft-365-outage-outlook-teams-second-day-111326",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "google-gemini-glasses-preorder",
-      "titulo": "Preventa gafas con Gemini",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-12",
-      "url": "https://thenextweb.com/news/google-samsung-smart-glasses-preorders-warby-parker-gentle-monster",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "langchain-300m",
-      "titulo": "LangChain US$300M a US$3.000M",
-      "empresa": "LangChain",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://techcrunch.com/2026/11/13/ai-agent-startup-langchain-hits-3b-valuation",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "openai-daybreak-redteam",
-      "titulo": "OpenAI Daybreak Red Team y Defense Factory",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-12",
-      "url": "https://www.theregister.com/security/2026/11/12/openai-launches-security-products-tells-orgs-theyre-doomed-if-they-dont-use-them/5309500",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "openai-robotics-team-disbanded",
-      "titulo": "OpenAI disuelve equipo de robótica",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://fortune.com/2026/11/13/openai-disbands-robotics-team-as-its-general-models-start-running-robots",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "anthropic-managed-agents-self-hosted",
-      "titulo": "Claude Managed Agents autoalojado",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-12",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "reportado_en": "informes/2026-11-14.md"
-    },
-    {
-      "id": "nvidia-ceo-search",
-      "titulo": "NVIDIA busca nuevo director ejecutivo",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://www.cnbc.com/2026/11/13/nvidia-huang-ceo-replacement-search.html",
-      "reportado_en": "informes/2026-11-14.md"
-    },
     {
       "id": "crowdstrike-fiddler-dreadnode",
       "titulo": "CrowdStrike compra Fiddler AI y Dreadnode (~US$495M)",
@@ -2776,6 +2696,62 @@
       "fecha_anuncio": "2026-12-13",
       "url": "https://www.tomshardware.com/video-games/pc-gaming/ukrainian-dev-builds-1-1-kyiv-air-defense-game-in-under-25-days-using-claude-code-dev-says-game-offers-an-illusion-of-control-to-cope-with-real-life-attacks-200-000-lines-of-code-would-have-taken-eight-years-to-write-manually",
       "reportado_en": "informes/2026-12-14"
+    },
+    {
+      "id": "oracle-q2-fy27-results-dec14",
+      "titulo": "Oracle T2 FY27: nube +80 %, Google y Meta clientes OCI, RPO baja",
+      "empresa": "Oracle",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+      "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "wall-street-close-dec14-ai-funding-fears",
+      "titulo": "Cierre 14 dic: Nasdaq −1,18 %, NVIDIA −3 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-14",
+      "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "gemini-argon-to-carbon-executed-dec15",
+      "titulo": "Argon se redirige a Carbon desde hoy",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://routerplus.com/news/gemini-4-argon-deprecated-routes-to-carbon-december-15",
+      "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "anthropic-reseller-korea-japan-dec15",
+      "titulo": "Anthropic: revendedores en Corea y Japón",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://news.az/news/anthropic-expands-claude-ai-reseller-network-to-south-korea-japan",
+      "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "ai-funding-week-dec7-13-aikido",
+      "titulo": "Rondas: Aikido US$370M, Outset, Ora, Concept",
+      "empresa": "Startups",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://theaiinsider.tech/2026/12/14/the-ai-insider-funding-pulse-6/",
+      "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "ai-personal-assistants-funding-2026",
+      "titulo": "Asistentes personales IA: ~US$4.000M en 2026",
+      "empresa": "Startups",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://finance.yahoo.com/technology/ai/articles/94-ai-assistant-funding-startups-212941061.html",
+      "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "micron-q1-fy27-preview-dec17",
+      "titulo": "Previa Micron 17 dic",
+      "empresa": "Micron",
+      "fecha_anuncio": "2026-12-04",
+      "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch",
+      "reportado_en": "informes/2026-12-15"
     }
   ]
 }
