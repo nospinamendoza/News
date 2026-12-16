@@ -1,94 +1,6 @@
 {
-  "actualizado": "2026-12-15T07:20:00-05:00",
+  "actualizado": "2026-12-16T07:20:00-05:00",
   "noticias": [
-    {
-      "id": "crowdstrike-fiddler-dreadnode",
-      "titulo": "CrowdStrike compra Fiddler AI y Dreadnode (~US$495M)",
-      "empresa": "CrowdStrike",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://www.securityweek.com/crowdstrike-reportedly-paying-495-million-for-ai-security-firms-fiddler-dreadnode/amp/",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "openai-databricks-partnership",
-      "titulo": "OpenAI y Databricks: ChatGPT y Codex sobre datos gobernados",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://www.databricks.com/blog/openai-and-databricks-enterprise-ai-your-governed-data",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "cloudflare-kitesurf",
-      "titulo": "Cloudflare Kitesurf, navegador para agentes",
-      "empresa": "Cloudflare",
-      "fecha_anuncio": "2026-11-14",
-      "url": "https://mlq.ai/news/cloudflare-open-sources-kitesurf-its-workers-based-browser-engine-for-ai-agents",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "ibm-microsoft-imagine-enterprise",
-      "titulo": "IBM y Microsoft Imagine Enterprise",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://portalerp.com/noticia/ibm-and-microsoft-introduce-imagine-enterprise-for-ai-agent-deployment",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "microsoft-ignite-2026-agenda",
-      "titulo": "Microsoft Ignite 17-20 nov",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://itdaily.com/events/microsoft-ignite/",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "github-copilot-deprecation-nov16",
-      "titulo": "GitHub Copilot retira modelos el 16 nov",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-10-15",
-      "url": "https://github.blog/changelog/2026-10-15-upcoming-deprecation-of-selected-github-copilot-models-in-mid-november",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "gemini-preview-shutdown-nov17",
-      "titulo": "Apagado de modelos preview de la API de Gemini el 17 nov",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://ai.google.dev/gemini-api/docs/deprecations",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "gemini-gems-to-skills",
-      "titulo": "Gems de Gemini pasan a Skills (sin confirmar)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://androidauthority.com/google-sunset-gemini-gems-november-3716162",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "meta-terms-20nov-paused",
-      "titulo": "Meta pausa términos para anunciantes del 20 nov",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-05",
-      "url": "https://searchenginejournal.com/meta-pauses-updated-business-ad-terms/596493",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "mercor-750m",
-      "titulo": "Mercor levanta US$750M a US$20.000M",
-      "empresa": "Mercor",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://www.staffingindustry.com/news/global-daily-news/mercor-lands-750m-funding-round-valuing-staffing-platform-at-20b",
-      "reportado_en": "informes/2026-11-15"
-    },
-    {
-      "id": "tencent-workbuddy",
-      "titulo": "Tencent Cloud WorkBuddy",
-      "empresa": "Tencent",
-      "fecha_anuncio": "2026-11-13",
-      "url": "https://www.gate.com/news/detail/TENCENT/tencent-cloud-launches-workbuddy-ai-agent-for-international-enterprises-25610595",
-      "reportado_en": "informes/2026-11-15"
-    },
     {
       "id": "nvidia-huang-weighs-comeback",
       "titulo": "Jensen Huang evaluaría volver como CEO (FT)",
@@ -2752,6 +2664,86 @@
       "fecha_anuncio": "2026-12-04",
       "url": "https://fool.com/investing/2026/12/04/micron-reports-dec-17-the-memory-cycle-number-to-watch",
       "reportado_en": "informes/2026-12-15"
+    },
+    {
+      "id": "wall-street-close-dec15-ppi-nvidia-119",
+      "titulo": "Cierre 15 dic: IPP núcleo +0,4 %, NVIDIA US$119,22, Oracle +9,9 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://eurasiabusinessnews.com/2026/12/16/stock-market-today-december-15-2026-dow-erases-2026-gains-as-oracles-rally-fails-to-lift-wall-street-gold-at-3695/",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "openai-skydive-computer-use-dec14",
+      "titulo": "OpenAI Skydive: control del computador en ChatGPT macOS",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "openai-federal-agency-proposal-rsi-rename-dec15",
+      "titulo": "OpenAI propone agencia federal y renombra equipo RSI",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://theinformation.com/briefings/openai-proposes-new-federal-agency-oversee-ai",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "anthropic-independent-evaluators-principles-dec15",
+      "titulo": "Anthropic: principios para evaluadores independientes",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://www.anthropic.com/news",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "anthropic-disrupts-russia-recruitment-op-dec15",
+      "titulo": "Anthropic frena uso de Claude en reclutamiento engañoso para Rusia",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://www.anthropic.com/news",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "claude-home-widgets-voice-calls-code",
+      "titulo": "Claude: widgets de pantalla y llamadas de voz en Claude Code (sin confirmar)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://releasebot.io/updates/anthropic",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "gemini-api-decision-2-lyria-4-dec15",
+      "titulo": "Gemini API: Decision 2, Lyria 4, apagado lyria-realtime-exp",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "gemini-enterprise-nano-banana-3-token-budgets",
+      "titulo": "Gemini Enterprise: Nano Banana 3, presupuestos de tokens",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-14",
+      "url": "https://docs.cloud.google.com/gemini/enterprise/docs/release-notes",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "characterai-states-agree-privacy-dec15",
+      "titulo": "Character.AI: estados aceptan cláusulas de privacidad",
+      "empresa": "Character.AI",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://news.bloomberglaw.com/bankruptcy-law/states-agree-to-character-ai-sales-to-disney-investment-firm",
+      "reportado_en": "informes/2026-12-16"
+    },
+    {
+      "id": "ai-agent-security-funding-dec15",
+      "titulo": "Rondas: Irregular, All Purpose, Doppel, Spectral Labs, Runlayer",
+      "empresa": "Startups",
+      "fecha_anuncio": "2026-12-15",
+      "url": "https://siliconangle.com/2026/12/15/ai-safety-specialist-irregular-closes-200m-investment",
+      "reportado_en": "informes/2026-12-16"
     }
   ]
 }
