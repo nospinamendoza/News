@@ -1,46 +1,6 @@
 {
-  "actualizado": "2026-12-18T07:40:00-05:00",
+  "actualizado": "2026-12-19T07:40:00-05:00",
   "noticias": [
-    {
-      "id": "nvidia-q3-fy27-results",
-      "titulo": "NVIDIA T3 FY27: US$115.800M, guía T4 US$130.000M",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-financial-results-for-third-quarter-fiscal-2027",
-      "reportado_en": "informes/2026-11-18"
-    },
-    {
-      "id": "nvidia-board-no-reinstate-huang",
-      "titulo": "Junta de NVIDIA no reinstalaría a Huang (RTTNews)",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://www.rttnews.com/3715835/nvidia-q3-results-surge-on-data-center-strength-board-not-to-reinstate-huang-as-ceo-stock-gains.aspx",
-      "reportado_en": "informes/2026-11-18"
-    },
-    {
-      "id": "microsoft-ignite-2026-day1",
-      "titulo": "Ignite 2026: Copilot Code, Autopilot, Office in Copilot, MAI-Code-2",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://blogs.microsoft.com/blog/2026/11/17/ignite-2026-building-the-frontier-ecosystem/",
-      "reportado_en": "informes/2026-11-18"
-    },
-    {
-      "id": "anthropic-ipo-guide-top-of-range-nov17",
-      "titulo": "Anthropic guía IPO al tope del rango o más (Bloomberg)",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://bloomberg.com/news/articles/2026-11-17/anthropic-is-said-to-guide-ipo-price-to-top-of-range-or-above",
-      "reportado_en": "informes/2026-11-18"
-    },
-    {
-      "id": "anthropic-meetings-incident-nov17",
-      "titulo": "Incidente: Claude no podía unirse a reuniones",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://status.claude.com",
-      "reportado_en": "informes/2026-11-18"
-    },
     {
       "id": "anthropic-ipo-priced-83",
       "titulo": "Anthropic fija IPO en US$83, ~US$81.300M",
@@ -2744,6 +2704,94 @@
       "fecha_anuncio": "2026-12-16",
       "url": "https://koreatimes.co.kr/world/20261217/xi-says-trump-told-him-us-could-export-more-computing-chips-to-china",
       "reportado_en": "informes/2026-12-18"
+    },
+    {
+      "id": "mercados-cierre-2026-12-18",
+      "titulo": "Wall Street 18 dic: tercera subida; triple witching récord; Micron −6,2 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://ktwb.com/2026/12/18/equities-climb-in-broad-rally-but-micron-warning-weighs-on-semis/",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "anthropic-ant-record-155-2026-12-18",
+      "titulo": "ANT cierra en récord US$155,07 antes del Nasdaq-100",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://www.cnbc.com/2026/12/18/anthropic-is-set-to-join-the-nasdaq-100-the-shares-should-be-in-demand-next-week.html",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "anthropic-bloqueo-investigacion-preentrenamiento-2026-12-18",
+      "titulo": "Expanding our safeguards on AI research: próximo Opus bloquea preentrenamiento de LLM",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://www.anthropic.com/news",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "claude-changelog-2026-12-18",
+      "titulo": "Changelog Claude 18 dic: archivos con conectores, logins guardados, Agent Proxy",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://claude.com/changelog",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "gpt-63-astra-microsoft-copilot-oficial-2026-12-17",
+      "titulo": "GPT-6.3 Astra en Microsoft Copilot (confirmado oficial)",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "openai-gpt-live-1-2-2026-12-18",
+      "titulo": "GPT-Live-1.2 con voz y video full-duplex",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "chatgpt-apple-watch-oficial-2026-12-17",
+      "titulo": "App ChatGPT Apple Watch confirmada; fin soporte Mac Intel 15 ene",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "google-gemini-helium-ga-2026-12-18",
+      "titulo": "gemini-helium GA en Gemini API; Gemini Live 1 GA",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://aistudio.google.com/docs/changelog",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "meta-muse-realtime-voice-2026-12-17",
+      "titulo": "Muse Realtime Voice en Meta Model API",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://research.meta.ai/blog/muse-realtime-voice",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "thinking-machines-inkling-interaction-2026-12-17",
+      "titulo": "Inkling Interaction de Thinking Machines",
+      "empresa": "Startup",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "nvidia-tras-lutnick-sin-cargos-2026-12-18",
+      "titulo": "Sin cargos formales a Alice Huang/Kang Wei; Senado sigue en 2027",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
+      "reportado_en": "informes/2026-12-19"
     }
   ]
 }
