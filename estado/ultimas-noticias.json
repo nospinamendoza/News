@@ -1,94 +1,6 @@
 {
-  "actualizado": "2026-12-19T07:40:00-05:00",
+  "actualizado": "2026-12-20T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-ipo-priced-83",
-      "titulo": "Anthropic fija IPO en US$83, ~US$81.300M",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "google-gemini-4-neon",
-      "titulo": "Google lanza Gemini 4 Neon",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-neon/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "openai-gpt-6-2-astra-sol",
-      "titulo": "OpenAI lanza GPT-6.2 Astra y Sol",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://openai.com/index/introducing-gpt-6-2-astra-sol",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "nvidia-stock-nov18-china-halt",
-      "titulo": "NVIDIA cae 2,9% y frena envíos Hopper a China",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/11/18/stock-market-today-nov-18-nvidia-slips-on-strong-results-as-succession-and-china-business-risks-weigh/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "microsoft-decision-1-1-ga",
-      "titulo": "Microsoft-Decision-1.1 GA",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://commandline.microsoft.com/microsoft-decision-model-ga/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "microsoft-ignite-2026-security-windows-details",
-      "titulo": "Ignite: seguridad para agentes en Windows",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://blogs.windows.com/windowsexperience/2026/11/17/microsoft-ignite-2026-building-windows-for-the-next-era-of-work/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "google-genie-4-project-genie-available",
-      "titulo": "Project Genie para AI Ultra",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/genie-4-now-available-project-genie/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "banks-customers-liable-ai-agents",
-      "titulo": "Bancos: el cliente responde por sus agentes de IA",
-      "empresa": "Banca",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://techcrunch.com/2026/11/18/more-banks-says-customers-using-ai-agents-are-on-their-own-even-if-they-get-hacked/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "openai-figaro-daybreak-accounting",
-      "titulo": "OpenAI: Le Figaro, Daybreak OTAN, ChatGPT for Accounting",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://openai.com/index/le-groupe-figaro-and-openai-announce-partnership/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "openai-chip-design-jalapeno",
-      "titulo": "OpenAI usa sus modelos para diseño de chips",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://openai.com/index/advancing-chip-design-with-our-models/",
-      "reportado_en": "informes/2026-11-19"
-    },
-    {
-      "id": "schools-google-search-ai-nyt",
-      "titulo": "Colegios evalúan alternativas a Google Search",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://www.nytimes.com/2026/11/18/technology/google-gemini-ai-search-schools-nyc-la-chicago.html",
-      "reportado_en": "informes/2026-11-19"
-    },
     {
       "id": "anthropic-ant-debut-day1-close-97",
       "titulo": "Anthropic debuta en Nasdaq y cierra en US$97,17 (+17%)",
@@ -2792,6 +2704,110 @@
       "fecha_anuncio": "2026-12-18",
       "url": "https://www.cnbc.com/2026/12/18/whats-next-nvidia-lutnick-congress.html",
       "reportado_en": "informes/2026-12-19"
+    },
+    {
+      "id": "anthropic-politica-preentrenamiento-reacciones-2026-12-20",
+      "titulo": "Rechazo a la política de bloqueo de investigación de preentrenamiento (LeCun, Lambert)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-19",
+      "url": "https://gizmodo.com/some-legitimate-research-will-be-blocked-anthropic-adds-unpopular-new-safegaurd-2000854556",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "correccion-hora-apertura-nasdaq100-2026-12-20",
+      "titulo": "Corrección: apertura 9:30 Bogotá; estimación JPMorgan ~US$12.700M",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-20",
+      "url": "https://ir.nasdaq.com/news-releases/news-release-details/anthropic-pbc-join-nasdaq-100-indexr-inclusion-coincide-annual",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "neel-nanda-deja-deepmind-2026-12-18",
+      "titulo": "Neel Nanda deja Google DeepMind y se une a METR (sin confirmar)",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://officechai.com/ai/google-deepminds-interpretability-lead-neel-nanda-resigns-says-ai-is-moving-too-fast-to-solve-ai-safety-in-time/",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "google-cloud-openai-agent-platform-docs-2026-12-20",
+      "titulo": "Documentación de Gemini Enterprise Agent Platform lista modelos de OpenAI",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-20",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/openai",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "anthropic-rattle-2026-12-17",
+      "titulo": "Rattle, lenguaje verificable (vista previa)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://github.com/anthropics/rattle",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "claude-changelog-2026-12-19",
+      "titulo": "Changelog Claude 19 dic y Skills desde MCP GA",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-19",
+      "url": "https://claude.com/changelog",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "openai-chatgpt-for-marketing-2026-12-18",
+      "titulo": "ChatGPT for Marketing (Market beyond your means)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://openai.com/index/market-beyond-your-means/",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "openai-pbc-impact-report-2026-12-17",
+      "titulo": "Public Benefit Impact Report: 1.200M usuarios semanales",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://openai.com/index/pbc-impact-report-2026",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "openai-etched-kernels-2026-12-18",
+      "titulo": "OpenAI y Etched: modelos escriben kernels",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://openai.com/index/faster-inference-with-etched/",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "meta-muse-glimmer-1-5-2026-12-18",
+      "titulo": "Muse Glimmer 1.5, 30B abierto Apache 2.0",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://dev.meta.ai/models/muse-glimmer",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "nvidia-neoclouds-vigilar-clientes-2026-12-18",
+      "titulo": "NVIDIA pide a neoclouds vigilar a clientes finales",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://thenextweb.com/news/nvidia-neoclouds-export-controls-vet-downstream-customers-cnbc",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "ftc-doj-reverse-acquihire-2026-12-17",
+      "titulo": "FTC/DOJ: reverse acquihires notificables bajo HSR",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-17",
+      "url": "https://www.foley.com/insights/publications/2026/12/ftc-and-doj-clarify-when-reverse-acquihires-are-reportable-under-the-hsr-act/",
+      "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "wells-fargo-agentes-ia-2026-12-19",
+      "titulo": "Wells Fargo responsabiliza al cliente por su agente de IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-19",
+      "url": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents",
+      "reportado_en": "informes/2026-12-20"
     }
   ]
 }
