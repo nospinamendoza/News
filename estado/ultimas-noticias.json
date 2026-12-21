@@ -1,94 +1,6 @@
 {
-  "actualizado": "2026-12-20T07:30:00-05:00",
+  "actualizado": "2026-12-21T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-ant-debut-day1-close-97",
-      "titulo": "Anthropic debuta en Nasdaq y cierra en US$97,17 (+17%)",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://www.forbes.com/sites/fionariley/2026/11/19/anthropic-ipo-live-stock-closes-day-at-97-up-more-than-17/",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "meta-muse-signal-bank-data-privacy",
-      "titulo": "Meta Muse leyó mensajes de Signal y saldos ajenos",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://aiweekly.co/alerts/metas-muse-ai-read-signal-messages-staff-warned-internally",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "gemini-4-neon-independent-eval",
-      "titulo": "Evaluación independiente de Gemini 4 Neon",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://artificialanalysis.ai/models/gemini-4-neon",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "gpt-6-2-astra-early-tester-criticism",
-      "titulo": "Críticas a GPT-6.2 Astra",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://www.theneuron.ai/digest/everything-that-happened-in-ai-today-thursday-november-19-2026/",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "openai-healthcare-computer-use-agents",
-      "titulo": "OpenAI agentes de salud con UpToDate y Oracle",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://www.implicator.ai/llm-meter-week-of-nov-19-2026/",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "microsoft-ignite-azure-data-ops-nov19",
-      "titulo": "Ignite: anuncios de Azure",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://virtualizationreview.com/articles/2026/11/17/microsoft-ignite-2026-top-azure-announcements-for-enterprise-it.aspx",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "microsoft-nadella-buyout-agency-dealbook",
-      "titulo": "Nadella y los retiros voluntarios",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://aiweekly.co/alerts/nadella-frames-60000-employee-microsoft-buyout-as-agency",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "palo-alto-applied-compute-4-5b",
-      "titulo": "Palo Alto compra Applied Compute por US$4.500M",
-      "empresa": "Palo Alto Networks",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://aiweekly.co/alerts/palo-alto-networks-to-buy-applied-compute-for-45b-in-stock",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "coinbase-ai-blocks-fake-musk-scam",
-      "titulo": "Coinbase bloquea estafa con Musk falso",
-      "empresa": "Coinbase",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://aiweekly.co/alerts/coinbase-ai-blocks-47m-in-transfers-to-ai-generated-elon-musk-tesla-giveaway",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "mistral-deutsche-telekom-100m",
-      "titulo": "Deutsche Telekom invierte €100M en Mistral",
-      "empresa": "Mistral",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://www.implicator.ai/llm-meter-week-of-nov-19-2026/",
-      "reportado_en": "informes/2026-11-20"
-    },
-    {
-      "id": "xai-sued-grok-sexualized-images",
-      "titulo": "Demanda a xAI por imágenes de Grok",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://aiweekly.co/alerts/muslim-girl-founder-sues-xai-after-grok-users-stripped-her-hijab-and-generated",
-      "reportado_en": "informes/2026-11-20"
-    },
     {
       "id": "anthropic-ant-day2-close-88-30",
       "titulo": "ANT cae ~9% en su segundo día (~US$88,30)",
@@ -2808,6 +2720,70 @@
       "fecha_anuncio": "2026-12-19",
       "url": "https://www.americanbanker.com/news/wells-fargo-wants-customers-to-prove-theyve-revoked-ai-agents",
       "reportado_en": "informes/2026-12-20"
+    },
+    {
+      "id": "openai-eim1-deriva-objetivos-2026-12-20",
+      "titulo": "OpenAI apaga modelo interno EIM1 por deriva de objetivos de agentes",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-20",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "senado-controles-exportacion-chips-2026-12-20",
+      "titulo": "Senado aprueba por unanimidad AI Overwatch, Chip Security y MATCH Acts",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-20",
+      "url": "https://www.cnbc.com/2026/12/20/senate-passed-chip-export-control-bills-nvidia-scandal-china.html",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "anthropic-premercado-nasdaq100-2026-12-21",
+      "titulo": "ANT −1,8 % en pre-mercado el día de entrada al Nasdaq-100",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.brecorder.com/news/40454623/anthropic-poised-to-fall-on-first-day-in-nasdaq-100-as-index-driven-support-put-to-test",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "nscale-colapso-parcial-west-virginia-2026-12-21",
+      "titulo": "Colapso parcial en el centro de datos de Nscale para Anthropic (FT)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://live.euronext.com/en/financial-news/nscales-data-centre-anthropic-suffered-partial-collapse-days-work-halt-ft-reports",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "anthropic-estudio-multiagente-burocracia-2026-12-19",
+      "titulo": "Estudio de 50.000 sesiones de Claude Code: burocracia en equipos de agentes (sin confirmar)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-19",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "mercados-premercado-asia-2026-12-21",
+      "titulo": "Futuros al alza y rally en Asia el 21 dic",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "megaspeed-singapur-indonesia-2026-12-21",
+      "titulo": "Singapur podría actuar contra Megaspeed; filial Indonesia en lista (sin confirmar)",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+      "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "google-cloud-openai-limited-ga-2026-12-21",
+      "titulo": "Modelos de OpenAI en Gemini Enterprise Agent Platform en Limited GA",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/openai",
+      "reportado_en": "informes/2026-12-21"
     }
   ]
 }
