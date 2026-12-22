@@ -1,62 +1,6 @@
 {
-  "actualizado": "2026-12-21T07:30:00-05:00",
+  "actualizado": "2026-12-22T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-ant-day2-close-88-30",
-      "titulo": "ANT cae ~9% en su segundo día (~US$88,30)",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://finance.yahoo.com/markets/stocks/articles/anthropic-stock-came-within-5-211710460.html",
-      "reportado_en": "informes/2026-11-21"
-    },
-    {
-      "id": "nvidia-sec-probe-ai-selloff-nov20",
-      "titulo": "NVIDIA y Broadcom caen ~12%; investigación SEC reportada",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://www.investmentnews.com/equities/embattled-nvidia-faces-sec-probe-as-california-attorney-general-eyes-action/269054",
-      "reportado_en": "informes/2026-11-21"
-    },
-    {
-      "id": "gemini-computer-use-mac",
-      "titulo": "Gemini computer use en Mac",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
-      "reportado_en": "informes/2026-11-21"
-    },
-    {
-      "id": "meta-muse-response-isolated-incidents",
-      "titulo": "Meta: incidentes aislados en Muse; Whittaker critica",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://9to5mac.com/2026/11/19/major-privacy-breaches-reported-in-muse-ai-including-bank-balances/",
-      "reportado_en": "informes/2026-11-21"
-    },
-    {
-      "id": "replit-multi-agent-opus55-study",
-      "titulo": "Replit: 32 agentes Opus 5.5, 18,9x",
-      "empresa": "Replit",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://frontier.replit.com/throwing-headcount-at-the-problem/",
-      "reportado_en": "informes/2026-11-21"
-    },
-    {
-      "id": "canva-hide-ai-controls",
-      "titulo": "Canva permite ocultar funciones de IA",
-      "empresa": "Canva",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://www.canva.com/newsroom/news/ai-controls-canva/",
-      "reportado_en": "informes/2026-11-21"
-    },
-    {
-      "id": "cloudflare-clairic-open-weights",
-      "titulo": "Cloudflare Clairic modelos abiertos",
-      "empresa": "Cloudflare",
-      "fecha_anuncio": "2026-11-18",
-      "url": "https://blog.cloudflare.com/open-clairic/",
-      "reportado_en": "informes/2026-11-21"
-    },
     {
       "id": "nasdaq-close-nov20-ai-rout",
       "titulo": "Nasdaq -5,28% el 20 nov; peor semana desde 2020",
@@ -2784,6 +2728,78 @@
       "fecha_anuncio": "2026-12-21",
       "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/partner-models/openai",
       "reportado_en": "informes/2026-12-21"
+    },
+    {
+      "id": "anthropic-claude-opus-sonnet-5-6-2026-12-21",
+      "titulo": "Claude Opus 5.6 y Sonnet 5.6 (GA, mismos precios, salvaguardas con redirección)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.anthropic.com/news/claude-opus-5-6",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "anthropic-alineacion-constitucion-speed-limit-2026-12-21",
+      "titulo": "Posts de alineación, constitución y 'speed limit' a la automejora; Claude 3D Builds",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.anthropic.com/news",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "congreso-aprueba-controles-chips-2026-12-21",
+      "titulo": "La Cámara aprueba 331-0 el Export Controls Modernization Act",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.nbcnews.com/business/economy/house-passes-ai-chip-export-limits-trump-nvidia-rcna615847",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "openai-gpt-ada-voyager-2026-12-21",
+      "titulo": "GPT-Ada y programa Voyager",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://fortune.com/2026/12/21/openai-debuts-gpt-6-2-cyber-and-gpt-ada-bringing-its-model-release-count-to-over-50-for-the-year/",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "openai-gpt-6-2-cyber-2026-12-21",
+      "titulo": "GPT-6.2 Cyber (acceso por solicitud)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://openai.com/news",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "anthropic-debut-nasdaq100-2026-12-21",
+      "titulo": "ANT −4,2 % en su primer día en el Nasdaq-100",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://www.benzinga.com/markets/equities/26/12/64348805/anthropic-stock-worst-day-since-ipo-nasdaq-100",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "mercados-cierre-2026-12-21",
+      "titulo": "Wall Street 21 dic: cuarta subida; bono 10 años >5 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-21",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "singapur-inspector-megaspeed-2026-12-21",
+      "titulo": "Singapur nombra inspector para Megaspeed (sin confirmar)",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://sg.news.yahoo.com/singapore-appoints-inspector-probe-megaspeed-070709000.html",
+      "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "previa-pce-pib-2026-12-22",
+      "titulo": "Previa PCE/PIB 23 dic: núcleo 3,2–3,3 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
+      "reportado_en": "informes/2026-12-22"
     }
   ]
 }
