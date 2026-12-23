@@ -1,70 +1,6 @@
 {
-  "actualizado": "2026-12-22T07:30:00-05:00",
+  "actualizado": "2026-12-23T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "nasdaq-close-nov20-ai-rout",
-      "titulo": "Nasdaq -5,28% el 20 nov; peor semana desde 2020",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://www.upi.com/Top_News/US/2026/11/20/stocks-dow-jones-nasdaq-correction-territory/1061795214998/",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "nvidia-california-ag-subpoena",
-      "titulo": "Fiscal de California cita a NVIDIA",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://thedailyguardian.com/business/california-ag-subpoenas-nvidia-over-concerns-about-former-ceo-china-ties-776375/",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "openai-oregon-lawsuit-2b",
-      "titulo": "Oregon demanda a OpenAI por US$2.035M",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://www.opb.org/article/2026/11/17/oregon-ag-sues-openai-claims-company-knowingly-endangers-teens/",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "google-gemini-tasks-calls-businesses",
-      "titulo": "Gemini Tasks llama a negocios",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://androidauthority.com/google-gemini-tasks-update-3736266",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "anthropic-ipo-closed-93-5b",
-      "titulo": "Anthropic cierra IPO con sobreasignación (~US$93.500M)",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-21-2026-anthropic-closes-a-935b-ipo-gemini-learns-to-drive-your-mac-5cj9",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "anthropic-npr-ipo-safety-analysis",
-      "titulo": "NPR: IPO pone a prueba la misión de seguridad",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-21",
-      "url": "https://www.npr.org/2026/11/21/nx-s1-6048678/anthropic-ipo-mission-ai-safety",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "openrouter-minimax-prompts-warning",
-      "titulo": "OpenRouter: prompts vía MiniMax pudieron ser leídos",
-      "empresa": "OpenRouter",
-      "fecha_anuncio": "2026-11-21",
-      "url": "https://explainx.ai/blog/openrouter-minimax-prompts-may-have-been-read-customer-email-november-2026",
-      "reportado_en": "informes/2026-11-22"
-    },
-    {
-      "id": "cognition-devin-security-threats",
-      "titulo": "Cognition Devin Security Threats",
-      "empresa": "Cognition",
-      "fecha_anuncio": "2026-11-21",
-      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-21-2026-anthropic-closes-a-935b-ipo-gemini-learns-to-drive-your-mac-5cj9",
-      "reportado_en": "informes/2026-11-22"
-    },
     {
       "id": "openai-perplexity-common-limits",
       "titulo": "OpenAI: Perplexity and Intelligence, límites comunes",
@@ -2800,6 +2736,158 @@
       "fecha_anuncio": "2026-12-22",
       "url": "https://investinglive.com/news/us-pce-preview-core-inflation-near-a-peak-or-still-climbing-as-fed-hike-path-is-tested/",
       "reportado_en": "informes/2026-12-22"
+    },
+    {
+      "id": "mercados-cierre-2026-12-22",
+      "titulo": "Wall Street cae el 22 dic; SOX −4,57 %, NVIDIA −4,6 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-22",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "anthropic-ant-cae-7-2026-12-22",
+      "titulo": "ANT −7,17 % a US$137,85",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/22/stock-market-today-dec-22-anthropic-falls-amid-tighter-ai-chip-export-limits/",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "trump-ley-chips-veremos-2026-12-22",
+      "titulo": "Trump sobre la ley de chips: 'veremos'",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://abcnews.com/Politics/trump-noncommittal-signing-chip-export-control-bill-congress/story?id=139132170",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "china-contramedidas-ley-chips-2026-12-22",
+      "titulo": "China promete contramedidas a la ley de chips",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://ai.info/news/china-countermeasures-us-ai-chip-export-bill",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "sp-rebaja-nvidia-aa-menos-2026-12-22",
+      "titulo": "S&P rebaja a NVIDIA de AA a AA-",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "claude-5-6-microsoft-365-copilot-2026-12-22",
+      "titulo": "Claude Opus/Sonnet 5.6 en Microsoft 365 Copilot",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://techcommunity.microsoft.com/t5/microsoft-copilot-blog/available-today-anthropic-s-claude-opus-5-6-and-claude-sonnet-5/ba-p/4584239",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "artificial-analysis-opus-5-6-2026-12-22",
+      "titulo": "Opus 5.6 n.º 1 en Artificial Analysis; quejas por bloqueos",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://artificialanalysis.ai/models/claude-opus-5-6",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "claude-changelog-2026-12-22",
+      "titulo": "Proyectos con mensajes entre sí; Resumable Messages",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://claude.com/changelog",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "openai-safety-cases-2026-12-22",
+      "titulo": "OpenAI exige expedientes de seguridad internos",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://openai.com/index/openai-safety-cases-update/",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "openai-chatgpt-servicios-financieros-astra-2026-12-22",
+      "titulo": "ChatGPT para servicios financieros con GPT-6.3 Astra",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://openai.com/index/chatgpt-financial-services-updates/",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "chatgpt-dot-reuniones-2026-12-22",
+      "titulo": "El dot de ChatGPT transcribe reuniones",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "openai-oficina-toronto-2026-12-22",
+      "titulo": "OpenAI abre oficina en Toronto",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://openai.com/index/opening-an-openai-office-in-canada/",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "gemini-helium-precio-2026-12-23",
+      "titulo": "Precio de gemini-helium US$1,50/US$7,50",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-18",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "meta-muse-network-2026-12-21",
+      "titulo": "Meta Muse Network",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "meta-muse-demanda-signal-2026-12-22",
+      "titulo": "Demanda contra Meta por Muse y Signal",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://news.bloomberglaw.com/privacy-and-data-security/meta-platforms-sued-after-muse-ai-agent-accessed-signal-app",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "kaiser-huelga-ia-2026-12-21",
+      "titulo": "Huelga de enfermeras de Kaiser por IA",
+      "empresa": "Trabajo",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://laist.com/news/health/kaiser-nurses-strike-across-california-over-ai-concerns",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "kimi-k3-2-flash-2026-12-22",
+      "titulo": "Moonshot Kimi K3.2 Flash",
+      "empresa": "Moonshot AI",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://siliconangle.com/2026/12/22/moonshot-launches-kimi-k3-2-flash-the-companys-first-small-model-for-everyday-work/",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "amazon-instinct-2026-12-21",
+      "titulo": "Instinct recomienda productos de Amazon",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://thenextweb.com/news/instinct-amazon-ai-agent-shopping-alexa-for-shopping",
+      "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "jfrog-skills-maliciosas-2026-12-21",
+      "titulo": "Más de 8.000 skills maliciosas (sin confirmar)",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
+      "reportado_en": "informes/2026-12-23"
     }
   ]
 }
