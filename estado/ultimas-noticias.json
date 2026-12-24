@@ -1,134 +1,6 @@
 {
-  "actualizado": "2026-12-23T07:30:00-05:00",
+  "actualizado": "2026-12-24T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "openai-perplexity-common-limits",
-      "titulo": "OpenAI: Perplexity and Intelligence, límites comunes",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://openai.com/index/perplexity-and-intelligence/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "openai-dots-plus-business-standard",
-      "titulo": "Dots en ChatGPT Plus y Business Standard",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-19",
-      "url": "https://www.engadget.com/2322656/openai-is-testing-dots-personal-agents-on-its-20-per-month-plus-tier/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "openai-reseller-approval-rule",
-      "titulo": "OpenAI exige aprobación a revendedores",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://www.semafor.com/article/11/20/2026/openai-tightens-grip-on-model-resellers",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "openai-academic-researchers-applications-open",
-      "titulo": "Abren solicitudes ChatGPT para investigadores",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://itbrief.com.au/story/openai-expands-free-chatgpt-access-for-researchers",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "trump-xi-military-ai-humans",
-      "titulo": "Trump y Xi: humanos en decisiones militares con IA",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://www.reuters.com/world/china/trump-xi-agreed-that-military-ai-decisions-should-involve-humans-bessent-says-2026-11-20/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "bessent-fed-ai-bubble-fears",
-      "titulo": "Bessent advierte contra subir tasas",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://www.semafor.com/article/11/22/2026/bessent-warns-on-fed-hike-as-ai-bubble-fears-mount",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "openrouter-removes-3-providers",
-      "titulo": "OpenRouter retira 3 proveedores ZDR",
-      "empresa": "OpenRouter",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://thehackernews.com/2026/11/openrouter-drops-3-providers-after.html",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "signal-blocks-os-ai-screen-reading",
-      "titulo": "Signal bloquea lectura de chats por IA del sistema",
-      "empresa": "Signal",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://thehackernews.com/2026/11/signal-blocks-ai-agents-from-reading.html",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "anthropic-riemann-claude-claim",
-      "titulo": "Reclamo de prueba de Riemann con Claude (en revisión)",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://techcrunch.com/2026/11/20/ai-claimed-a-solution-to-the-167-year-old-riemann-hypothesis-and-a-human-did-too/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "anthropic-wsj-wapo-profiles-post-ipo",
-      "titulo": "Perfiles de los Amodei tras la IPO",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://www.washingtonpost.com/technology/2026/11/22/inside-an-ai-prophets-secretive-plans-humanitys-future/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "nvidia-next-ceo-fortune",
-      "titulo": "Fortune: prioridades del próximo CEO de NVIDIA",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://fortune.com/2026/11/22/nvidia-next-ceo-international-business-reorganization-ai-equilibrium/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "amazon-decart-7-5b-report",
-      "titulo": "Amazon cerca de comprar Decart",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://www.mexc.com/crypto-pulse/article/stocks-ai-daily-on-nov-23-2026-193011",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "architect-labs-frostbite-ai-designed-cpu",
-      "titulo": "Architect Labs: CPU Frostbite diseñada por IA",
-      "empresa": "Startups",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "spacex-43b-project-saturn",
-      "titulo": "SpaceX deuda ~US$43.000M con Vera Rubin",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://fortune.com/2026/11/22/spacex-74-billion-ai-data-centers-texas-arizona-who-pays/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "meta-net-zero-2030-review",
-      "titulo": "Meta revisa meta cero emisiones 2030",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-22",
-      "url": "https://arstechnica.com/ai/2026/11/meta-reconsiders-2030-net-zero-goal-amid-record-emissions-from-ai-data-centers/",
-      "reportado_en": "informes/2026-11-23"
-    },
-    {
-      "id": "thinking-machines-inkling-2-mini",
-      "titulo": "Thinking Machines Inkling 2 Mini",
-      "empresa": "Thinking Machines",
-      "fecha_anuncio": "2026-11-20",
-      "url": "https://thenextweb.com/news/inkling-2-mini-thinking-machines-looped-open-weights-laptop",
-      "reportado_en": "informes/2026-11-23"
-    },
     {
       "id": "nvidia-huang-reinstated-ceo",
       "titulo": "NVIDIA repone a Jensen Huang como CEO",
@@ -2888,6 +2760,166 @@
       "fecha_anuncio": "2026-12-21",
       "url": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/",
       "reportado_en": "informes/2026-12-23"
+    },
+    {
+      "id": "tregua-eeuu-china-extendida-2026-12-23",
+      "titulo": "EE. UU. y China extienden la tregua hasta el 10 jul 2027",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://www.nbcnews.com/business/economy/us-china-extend-trade-truce-6-months-surprise-announcement-rcna616200",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "trump-ley-chips-guerra-comercial-2026-12-22",
+      "titulo": "Trump advierte guerra comercial por la ley de chips; plazo 1 ene",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "china-tierras-raras-prohibicion-2026-12-23",
+      "titulo": "China estudia prohibir las tierras raras (Reuters)",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://finance.yahoo.com/energy/articles/exclusive-china-weighs-broader-rare-083943847.html",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "pce-noviembre-2026-12-23",
+      "titulo": "PCE de noviembre: 3,8 % general, 3,4 % núcleo",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://www.bea.gov/news/2026/personal-income-and-outlays-november-2026",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "pib-t3-tercera-2026-12-23",
+      "titulo": "PIB T3 confirmado en 4,3 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://stockanalysis.com/news/us-gdp-third-estimate-q3-2026/",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "mercados-cierre-2026-12-23",
+      "titulo": "Cierre 23 dic: ANT +10,9 %, NVIDIA +4,4 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213131036.html",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "metr-anthropic-controles-2026-12-22",
+      "titulo": "METR: los controles de Anthropic no frenarían a sus agentes",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/23/inside-anthropic-ai-agents-run-the-show-and-humans-try-to-catch-up/",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "openai-eim1-informe-completo-2026-12-23",
+      "titulo": "Informe completo de EIM1",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "altman-agencia-federal-limites-2026-12-23",
+      "titulo": "Altman pide una agencia con límites de capacidad",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://techcrunch.com/2026/12/23/sam-altman-proposes-a-new-federal-agency-says-ai-safety-requires-the-attention-of-the-federal-government/",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "chatgpt-sonido-retiro-sol-terra-2026-12-23",
+      "titulo": "ChatGPT/Codex generan sonido; retiro de GPT-5.6 Sol y Terra",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "openai-animating-worlds-2026-12-23",
+      "titulo": "GPT-Ada para animación (Animating worlds)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://openai.com/index/animating-worlds",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "gemini-helium-cyber-permissive-2026-12-23",
+      "titulo": "gemini-helium-cyber-permissive GA (Fairwind)",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/release-notes",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "anthropic-biblioteca-matematica-2026-12-23",
+      "titulo": "Biblioteca matemática verificada de 77 millones de líneas",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://www.anthropic.com/research/tools-for-a-golden-library",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "anthropic-materia-oscura-2026-12-22",
+      "titulo": "Claude ayuda a diseñar un detector de materia oscura",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://www.anthropic.com/research/will-claude-discover-dark-matter",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "claude-code-5-6-default-2026-12-22",
+      "titulo": "Claude Code usa 5.6 por defecto",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://raw.githubusercontent.com/anthropics/claude-code/refs/heads/main/CHANGELOG.md",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "spacex-nvidia-250mm-2026-12-23",
+      "titulo": "SpaceX compraría US$250.000M en chips NVIDIA (sin confirmar)",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://finance.yahoo.com/technology/ai/articles/spacexs-reported-250-billion-nvidia-153632335.html",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "casa-blanca-memo-leyes-ia-2026-12-22",
+      "titulo": "Memorando de la Casa Blanca: las leyes actuales cubren la IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://www.pbs.org/newshour/politics/facing-ai-fears-trump-task-force-says-in-new-memo-it-will-enforce-laws-to-protect-americans",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "cloudflare-ataques-palo-alto-terra-2026-12-23",
+      "titulo": "Cloudflare +3.000 %; Palo Alto compra Terra",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://techcrunch.com/2026/12/23/palo-alto-networks-to-acquire-terra-security-to-tackle-ai-security-threats/",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "mistral-discovery-2026-12-23",
+      "titulo": "Mistral Discovery (sin confirmar)",
+      "empresa": "Mistral",
+      "fecha_anuncio": "2026-12-23",
+      "url": "https://mistral.ai/news/mistral-discovery",
+      "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "cognition-devin-ios-2026-12-22",
+      "titulo": "Devin en iPhone y iPad",
+      "empresa": "Cognition",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
+      "reportado_en": "informes/2026-12-24"
     }
   ]
 }
