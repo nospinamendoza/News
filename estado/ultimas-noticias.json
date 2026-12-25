@@ -1,134 +1,6 @@
 {
-  "actualizado": "2026-12-24T07:30:00-05:00",
+  "actualizado": "2026-12-25T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "nvidia-huang-reinstated-ceo",
-      "titulo": "NVIDIA repone a Jensen Huang como CEO",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "markets-close-nov23-nvidia-rebound",
-      "titulo": "Nasdaq +6,51%, NVIDIA +31,5% el 23 nov",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://financefeeds.com/stock-market-today-nasdaq-jumps-6-5-percent-as-huang-returns/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "anthropic-claude-ship-pr-agents",
-      "titulo": "Anthropic Claude Ship",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.zdnet.com/innovation/claude-ship-code-how-to-try/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "anthropic-enterprise-frontier-safeguards-bedrock",
-      "titulo": "Enterprise Frontier Safeguards y Bedrock Trusted Access",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "spacex-compute-anthropic-google",
-      "titulo": "SpaceX vendería cómputo a Anthropic y Google",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.nytimes.com/2026/11/23/business/elon-musk-ai-anthropic-google.html",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "openai-openworks-small-business",
-      "titulo": "OpenAI OpenWorks para pymes",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://decrypt.co/383848/openai-will-pay-8k-preach-ai-gospel-small-businesses",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "openai-gpt-6-2-sol-rollout-details",
-      "titulo": "GPT-6.2 Sol en Plus, Pro, Business y Enterprise",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.macrumors.com/2026/11/23/openai-gpt-6-2-sol-chatgpt/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "openai-shirudo-linux-security",
-      "titulo": "OpenAI y Cisco Shirudo",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://openai.com/index/introducing-shirudo/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "google-ai-mode-drive-wallet",
-      "titulo": "AI Mode con Drive y Wallet",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/23/google-searchs-ai-mode-can-now-tap-into-drive-and-wallet-for-more-personalized-responses/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "deepmind-quantum-agents-fusion",
-      "titulo": "DeepMind agentes y algoritmos cuánticos",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "amazon-decart-agreed-techcrunch",
-      "titulo": "Amazon acuerda comprar tecnología de Decart (reportado)",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "spacex-grok-lawsuits-oregon-virginia",
-      "titulo": "Oregon y Virginia demandan a SpaceX/xAI",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.cnbc.com/2026/11/23/oregon-virginia-spacex-grok-deepfake-lawsuits.html",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "megaspeed-trade-blacklist",
-      "titulo": "Megaspeed en lista negra comercial",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.bbc.com/news/articles/cv98xpg5dg5zo",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "zai-glm-5-4",
-      "titulo": "Z.ai GLM-5.4",
-      "empresa": "Z.ai",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://z.ai/blog/glm-5.4",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "nhs-edith-ai-mammography-trial",
-      "titulo": "Ensayo EDITH de IA en mamografías (Reino Unido)",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.semafor.com/article/11/23/2026/uk-starts-major-ai-breast-cancer-trial",
-      "reportado_en": "informes/2026-11-24"
-    },
-    {
-      "id": "canva-mcp-ga",
-      "titulo": "Canva MCP GA",
-      "empresa": "Canva",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://www.canva.com/newsroom/news/canva-mcp-update/",
-      "reportado_en": "informes/2026-11-24"
-    },
     {
       "id": "anthropic-shares-fall-below-ipo-price",
       "titulo": "Anthropic cae >6% bajo el precio de IPO",
@@ -2920,6 +2792,102 @@
       "fecha_anuncio": "2026-12-22",
       "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
       "reportado_en": "informes/2026-12-24"
+    },
+    {
+      "id": "trump-firmara-ley-chips-2026-12-24",
+      "titulo": "Trump dice que firmará la ley de chips",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://abcnews.com/Politics/trump-hell-sign-chip-export-control-bill-congress/story?id=139175009",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "mercados-cierre-2026-12-24",
+      "titulo": "Cierre 24 dic: ANT récord US$157,05",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://ceoeconomy.com/article/nyse-market-close-2026-12-24",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "singapur-cargos-megaspeed-2026-12-24",
+      "titulo": "Singapur presentará cargos contra Megaspeed (audiencia 28 dic)",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://www.nbcnews.com/business/corporations/megaspeed-facing-criminal-charges-singapore-rcna616278",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "cornell-chatbots-consejo-medico-2026-12-24",
+      "titulo": "Estudio: los chatbots ceden en consejo médico",
+      "empresa": "Investigación",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://news.weill.cornell.edu/news/2026/12/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "claroc-apps-ia-login-roto-2026-12-24",
+      "titulo": "~1.500 apps con inicio de sesión roto (sin confirmar)",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://ai.info/news/claroc-israeli-id-passport-data-ai-built-apps",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "google-antigravity-holiday-reset-2026-12-24",
+      "titulo": "Reinicio de la cuota de Gemini en Antigravity por Navidad",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://9to5google.com/2026/12/24/google-antigravity-holiday-quota-reset",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "matematicos-boicot-alpoge-2026-12-24",
+      "titulo": "547 matemáticos piden boicotear a un investigador de Anthropic",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "claude-conjectures-condiciones-2026-12-24",
+      "titulo": "Críticas a las condiciones de Claude Conjectures",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "deepmind-multiverse-agentes-2026-12-25",
+      "titulo": "MultiVerse: los agentes fallan ~30 % (sin confirmar)",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "cherny-claude-code-flujo-2026-12-24",
+      "titulo": "Cómo trabaja Boris Cherny con Claude Code",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "xerox-papel-respaldo-2026-12-24",
+      "titulo": "Xerox sube por copias en papel (sin confirmar)",
+      "empresa": "Xerox",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://www.businessinsider.com/xerox-stock-soaring-cyberattacks-surge-paper-printing-2026-12",
+      "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "tencent-hy4-1-flash-2026-12-24",
+      "titulo": "Tencent Hy4.1 Flash abierto (sin confirmar)",
+      "empresa": "Tencent",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
+      "reportado_en": "informes/2026-12-25"
     }
   ]
 }
