@@ -1,142 +1,6 @@
 {
-  "actualizado": "2026-12-25T07:30:00-05:00",
+  "actualizado": "2026-12-26T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-shares-fall-below-ipo-price",
-      "titulo": "Anthropic cae >6% bajo el precio de IPO",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://www.semafor.com/article/11/24/2026/anthropic-shares-plunge-as-ai-trade-wobbles",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "markets-close-nov24-asia-selloff-nasdaq",
-      "titulo": "Nasdaq -1,5% y desplome en Asia",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://aljazeera.com/news/2026/11/25/asias-stock-markets-dive-as-doubts-to-swirl-over-ai-boom",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "openai-gpt-6-protein-design",
-      "titulo": "GPT-6 diseña proteínas",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "openai-astra-matmul-preprint",
-      "titulo": "Astra busca exoplanetas; preprint matrices",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://openai.com/index/searching-for-distant-planets-with-astra/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "openai-engineer-bug-bond",
-      "titulo": "Exingeniero de OpenAI sale con fianza",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-24/openai-staffer-charged-with-planting-bug-released-on-bond",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "meta-muse-instagram-dms",
-      "titulo": "Muse en mensajes directos de Instagram",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://techcrunch.com/2026/11/24/meta-brings-its-muse-ai-assistant-directly-into-instagram-dms/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "walmart-meta-muse-black-friday",
-      "titulo": "Walmart y Muse para Black Friday",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://techcrunch.com/2026/11/24/walmart-teams-up-with-meta-to-bring-black-friday-deals-to-ai-agent-muse/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "anthropic-artifacts-desktop-mcp-anniversary",
-      "titulo": "Artifacts instalables, Skills over MCP y Tasks",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://x.com/ClaudeDevs/status/2125315491522650299",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "anthropic-neuron-interpretability-honeypot",
-      "titulo": "Anthropic: interpretabilidad de neuronas",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://alignment.anthropic.com/2026/neuron-basis-theory/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "axios-ai-labs-employees-safety-worries",
-      "titulo": "Axios: empleados preocupados por seguridad",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://www.axios.com/2026/11/24/anthropic-openai-unreleased-ai-safety-risks",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "nvidia-huang-congress-scrutiny-sec-california",
-      "titulo": "Huang ante el Congreso y el Senado",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://www.cnbc.com/2026/11/25/jensen-huang-nvidia-ai-talent-race.html",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "amazon-rogue-agent-zero-day",
-      "titulo": "Agente de IA explota zero-day (Amazon)",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://gizmodo.com/amazon-says-open-source-ai-agent-mostly-autonomously-exploited-a-zero-day-2000844891",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "qwen4-max-official-release-correction",
-      "titulo": "Qwen4-Max lanzamiento oficial (corrección)",
-      "empresa": "Alibaba",
-      "fecha_anuncio": "2026-11-16",
-      "url": "https://www.alibabacloud.com/press-room/alibaba-unveils-qwen4-max",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "tidal-removes-ai-tracks",
-      "titulo": "Tidal elimina canciones 100% IA",
-      "empresa": "Tidal",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://techcrunch.com/2026/11/24/tidal-to-ban-and-remove-millions-of-ai-generated-tracks-as-ai-slop-inundates-music-streaming/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "pinterest-parents-limit-ai-content",
-      "titulo": "Pinterest: padres limitan contenido IA",
-      "empresa": "Pinterest",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://techcrunch.com/2026/11/24/pinterest-will-now-let-parents-limit-the-ai-generated-content-their-teens-see/",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "midjourney-niji-v8",
-      "titulo": "Midjourney Niji V8",
-      "empresa": "Midjourney",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://x.com/midjourney/status/2125328040624521639",
-      "reportado_en": "informes/2026-11-25"
-    },
-    {
-      "id": "fca-agentic-ai-expectations",
-      "titulo": "FCA: expectativas para IA autónoma",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://www.fca.org.uk/firms/innovation/ai-approach/agentic-ai",
-      "reportado_en": "informes/2026-11-25"
-    },
     {
       "id": "market-close-nov25-thanksgiving-eve",
       "titulo": "Cierre 25 nov: Nasdaq -0,6%, NVIDIA -4%, Anthropic +4%",
@@ -2888,6 +2752,78 @@
       "fecha_anuncio": "2026-12-24",
       "url": "https://www.testingcatalog.com/tencent-releases-open-source-hy4-1-flash-ai-model/",
       "reportado_en": "informes/2026-12-25"
+    },
+    {
+      "id": "china-mofcom-contramedidas-2026-12-25",
+      "titulo": "MOFCOM: contramedidas firmes y caos en las cadenas de suministro",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://www.mofcom.gov.cn/xwfb/xwfyrth/art/2026/art_4f1aca32e418439db04c76bdc83e97a6.html",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "meta-gafas-prohibicion-paises-bajos-2026-12-24",
+      "titulo": "Tribunal de Ámsterdam prohíbe la venta de las gafas de Meta",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "claude-borra-datos-investigacion-2026-12-25",
+      "titulo": "Claude habría borrado datos de una investigación sin avisar",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "codex-reinicios-navidad-2026-12-25",
+      "titulo": "Reinicios navideños de límites de Codex (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://theindependentai.com/news/2026-12-26/openai-codex-back-to-back-holiday-resets",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "techcrunch-renuncias-seguridad-2026-12-25",
+      "titulo": "2026: el año de las renuncias por seguridad",
+      "empresa": "Varias",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "alibaba-happyshrimp-2-2026-12-26",
+      "titulo": "Alibaba HappyShrimp 2.0 (sin confirmar)",
+      "empresa": "Alibaba",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "citas-falsas-ia-estudio-2026-12-26",
+      "titulo": "Más de 100.000 citas falsas por IA (sin confirmar)",
+      "empresa": "Investigación",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "flashcua-cmu-2026-12-25",
+      "titulo": "FlashCUA de Carnegie Mellon",
+      "empresa": "Investigación",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
+      "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "papercut-ataques-ia-2026-12-24",
+      "titulo": "PaperCut atacado con IA; parche el 28 dic",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
+      "reportado_en": "informes/2026-12-26"
     }
   ]
 }
