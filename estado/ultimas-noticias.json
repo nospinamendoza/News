@@ -1,142 +1,6 @@
 {
-  "actualizado": "2026-12-26T07:30:00-05:00",
+  "actualizado": "2026-12-27T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "market-close-nov25-thanksgiving-eve",
-      "titulo": "Cierre 25 nov: Nasdaq -0,6%, NVIDIA -4%, Anthropic +4%",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://cnbc.com/2026/11/25/nvidia-ai-stock-tech-selloff.html",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "anthropic-mcp-skills-tasks-anniversary",
-      "titulo": "Skills over MCP beta, Tasks y Elicitation GA",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "anthropic-api-migration-rust",
-      "titulo": "Anthropic migra su API a Rust con Claude",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://www.anthropic.com/research/migrating-api-to-rust",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "anthropic-working-with-ai-enterprise-study",
-      "titulo": "Estudio de Anthropic: IA en 58 empresas",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://www.anthropic.com/research/working-with-ai",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "anthropic-amodei-human-control-axios",
-      "titulo": "Amodei: acusaciones absurdas",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://techcrunch.com/2026/11/25/anthropics-dario-amodei-calls-accusations-of-surrendering-human-control-to-ai-absurd/",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "anthropic-zurich-expansion",
-      "titulo": "Anthropic amplía Zúrich",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-25/anthropic-expands-in-zurich-moving-to-tap-city-s-ai-talent-pool",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "openai-private-inference-pilot",
-      "titulo": "OpenAI Private Inference piloto",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://openai.com/business/private-intelligence",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "openai-chat-work-shared-limits-rollout",
-      "titulo": "Límite compartido Chat+Work inicia con Pro",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "amazon-meta-muse-block-talks",
-      "titulo": "Amazon y Meta negocian sobre Muse",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://techcrunch.com/2026/11/25/amazon-and-meta-reportedly-in-talks-to-lift-blockade-on-ai-agent-muse/",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "spacex-fcc-starmind-1m-satellites",
-      "titulo": "FCC autoriza 1M satélites de IA de SpaceX",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://www.cnbc.com/2026/11/25/spacex-fcc-satellite-approval.html",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "new-york-ai-toy-ban",
-      "titulo": "Nueva York prohíbe juguetes con chatbots de IA",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "character-ai-auction-42-attorneys-general",
-      "titulo": "42 fiscales contra subasta de Character.AI",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "nvidia-huang-allhands-no-succession",
-      "titulo": "Huang: sin plan de sucesión; disculpas",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://www.cnbc.com/2026/11/24/jensen-huang-nvidia-employee-meeting.html",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "ant-ling-3-2-air-mit",
-      "titulo": "Ant Group Ling-3.2-air",
-      "empresa": "Ant Group",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://technode.com/2026/11/25/ant-releases-ling-3-2-air-multimodal-model-under-mit-license/",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "prismml-ternary-bonsai-2-5-27b",
-      "titulo": "PrismML Bonsai 2.5 27B en 5,9 GB",
-      "empresa": "PrismML",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://prismml.com/news/bonsai-2-5-27b",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "treasury-fincen-incident-ai-tool-suspected",
-      "titulo": "FinCEN desconecta sistemas tras incidente",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://therecord.media/treasury-fincen-takes-systems-offline-after-cyber-incident",
-      "reportado_en": "informes/2026-11-26"
-    },
-    {
-      "id": "ea-fc27-motson-ai-voice",
-      "titulo": "EA FC 27 voz IA de John Motson",
-      "empresa": "EA",
-      "fecha_anuncio": "2026-11-26",
-      "url": "https://www.bbc.co.uk/news/articles/c65y10j841jpo",
-      "reportado_en": "informes/2026-11-26"
-    },
     {
       "id": "nvidia-pauses-server-shipments-southeast-asia",
       "titulo": "NVIDIA pausa envíos de servidores al sudeste asiático",
@@ -2824,6 +2688,118 @@
       "fecha_anuncio": "2026-12-24",
       "url": "https://bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks",
       "reportado_en": "informes/2026-12-26"
+    },
+    {
+      "id": "openai-birch-swinnerton-dyer-2026-12-25",
+      "titulo": "OpenAI afirma haber probado la versión completa de Birch y Swinnerton-Dyer",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://raw.githubusercontent.com/openai/math/main/history.md",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "singapur-ataques-ia-nhg-2026-12-27",
+      "titulo": "Singapur: ataques con IA; 1,1 millones de afectados en NHG Health",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://www.asiaone.com/singapore/csa-police-ai-data-breaches",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "china-pagos-ataques-ia-2026-12-26",
+      "titulo": "Más de 50 empresas de pagos chinas atacadas (sin confirmar)",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://securityaffairs.com/206545/hacking/ai-powered-cyberattacks-hit-more-than-50-chinese-payment-firms.html",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "corea-norte-facestealer-2026-12-26",
+      "titulo": "Corea del Norte: robo de cripto con IA (FaceStealer)",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "china-ley-ia-legislativo-2026-12-22",
+      "titulo": "China revisa su primera ley de IA del 28 al 31 dic",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-22",
+      "url": "https://www.aninews.in/news/world/asia/china8217s-top-legislature-to-weigh-draft-ai-law-at-year-end-session20261222092519/",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "ley-chips-sin-firma-2026-12-27",
+      "titulo": "Ley de chips sigue sin firma (27 dic)",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://www.whitehouse.gov/presidential-actions/",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "codex-segundo-reinicio-2026-12-26",
+      "titulo": "Segundo reinicio de Codex completado; tercero anunciado (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://codex-reset.com/timeline",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "yougov-desconfianza-ia-2026-12-26",
+      "titulo": "YouGov: desconfianza en las empresas de IA",
+      "empresa": "Investigación",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://thenextweb.com/news/distrust-ai-companies-yougov-poll-europe-us-regulation",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "hoffman-tormenta-ciber-2026-12-26",
+      "titulo": "Hoffman: la tormenta de ciberseguridad ya empezó",
+      "empresa": "Varias",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://thenextweb.com/news/reid-hoffman-cybersecurity-apocalypse-open-weight-ai",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "notas-medicas-ia-cobros-2026-12-26",
+      "titulo": "Notas médicas con IA generan cobros sorpresa (sin confirmar)",
+      "empresa": "Salud",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://www.washingtonpost.com/health/2026/12/26/how-doctors-ai-note-takers-can-generate-surprise-bills-patients/",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "deepseek-busqueda-imagenes-2026-12-26",
+      "titulo": "DeepSeek añade búsqueda de imágenes a su API",
+      "empresa": "DeepSeek",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://technode.com/2026/12/26/deepseek-opens-image-search-api-to-developers-at-the-same-price-as-text-search/",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "vercel-auto-routing-2026-12-26",
+      "titulo": "Vercel Auto Routing (beta)",
+      "empresa": "Vercel",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://vercel.com/changelog/auto-routing-now-available-on-ai-gateway",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "qwen-poda-97-2026-12-26",
+      "titulo": "Recortan el 97 % de un modelo Qwen (sin confirmar)",
+      "empresa": "Alibaba",
+      "fecha_anuncio": "2026-12-26",
+      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
+      "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "sk-hynix-hbm4e-2026-12-27",
+      "titulo": "SK hynix produce HBM4E en masa (sin confirmar)",
+      "empresa": "SK hynix",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://www.koreaherald.com/article/10980844",
+      "reportado_en": "informes/2026-12-27"
     }
   ]
 }
