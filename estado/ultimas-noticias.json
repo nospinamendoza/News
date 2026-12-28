@@ -1,78 +1,6 @@
 {
-  "actualizado": "2026-12-27T07:30:00-05:00",
+  "actualizado": "2026-12-28T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "nvidia-pauses-server-shipments-southeast-asia",
-      "titulo": "NVIDIA pausa envíos de servidores al sudeste asiático",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-26",
-      "url": "https://www.benzinga.com/markets/tech/26/11/63661506/nvidia-pauses-server-shipments-to-4-southeast-asian-nations-as-us-tightens-china-ai-chip-controls-report",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "sp-considers-nvidia-downgrade",
-      "titulo": "S&P evalúa rebajar a NVIDIA a AA-",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://techcrunch.com/2026/11/25/sp-considers-nvidia-credit-downgrade-over-governance-and-key-man-risks/",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "gemini-4-argon-carbon-price-doubles-dec1",
-      "titulo": "Argon y Carbon duplican precio el 1 dic",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://news.sulat.com/2026/11/25/gemini-4-argon-guides",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "market-open-nov27-black-friday-ai-rebound",
-      "titulo": "Futuros y Asia rebotan el 27 nov",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://www.aljazeera.com/economy/2026/11/27/asian-stock-markets-rise-after-earlier-tech-rout",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "adobe-black-friday-ai-traffic",
-      "titulo": "Adobe: tráfico desde IA +127% en la temporada",
-      "empresa": "Comercio",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://business.adobe.com/blog/ai-traffic-higher-revenue-per-visit-retail-holiday",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "cognition-swe-2-1",
-      "titulo": "Cognition SWE-2.1",
-      "empresa": "Cognition",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-26-2026-one-meter-for-chatgpt-and-codex-cognition-doubles-down-europe-2j0o",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "sakana-namazu-small",
-      "titulo": "Sakana AI Namazu Small",
-      "empresa": "Sakana AI",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-26-2026-one-meter-for-chatgpt-and-codex-cognition-doubles-down-europe-2j0o",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "meta-your-algorithm-facebook",
-      "titulo": "Meta Your Algorithm",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://dev.to/hiroki-ii-ai/ai-daily-digest-november-26-2026-one-meter-for-chatgpt-and-codex-cognition-doubles-down-europe-2j0o",
-      "reportado_en": "informes/2026-11-27"
-    },
-    {
-      "id": "eu-sovereign-tech-equity-fund",
-      "titulo": "UE fondo tecnológico soberano €50.000M",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-25",
-      "url": "https://www.dw.com/en/eu-plans-50-billion-sovereign-tech-equity-fund-to-boost-quantum-technology/a-80047569",
-      "reportado_en": "informes/2026-11-27"
-    },
     {
       "id": "market-close-nov27-black-friday-rebound-november-balance",
       "titulo": "Cierre 27 nov y balance de noviembre (NVIDIA -26,5%)",
@@ -2800,6 +2728,86 @@
       "fecha_anuncio": "2026-12-27",
       "url": "https://www.koreaherald.com/article/10980844",
       "reportado_en": "informes/2026-12-27"
+    },
+    {
+      "id": "ley-chips-sin-firma-sera-ley-2026-12-27",
+      "titulo": "La ley de chips será ley sin la firma de Trump (vigente desde el 1 ene)",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "china-mao-ning-contramedidas-2026-12-28",
+      "titulo": "Cancillería china: contramedidas firmes",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://us.china-embassy.gov.cn/lcbt/wjbfyrbt/202612/t20261228_12087380.htm",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "premercado-chips-caen-2026-12-28",
+      "titulo": "Premercado 28 dic: chips a la baja; ataque a Cuba",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://www.tipranks.com/news/stock-market-today-dec-28-markets-weigh-cuba-strike-and-trumps-chip-bill-reversal-as-final-trading-week-begins",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "singapur-megaspeed-cargos-presentados-2026-12-28",
+      "titulo": "Megaspeed acusada: 576 servidores H800 por US$161,8M",
+      "empresa": "NVIDIA",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://www.cnbc.com/2026/12/28/singapore-megaspeed-charges-nvidia-servers.html",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "china-ley-ia-primera-lectura-2026-12-28",
+      "titulo": "Ley de IA china: 81 artículos en primera lectura",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://www.news.cn/politics/20261228/cecb266678354c819fd48d442d3c0a62/c.html",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "gemini-salvaguardas-criptoanalisis-2026-12-27",
+      "titulo": "Gemini rechaza pedidos de criptoanálisis",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "asia-pacifico-brechas-japon-corea-2026-12-27",
+      "titulo": "Brechas en Japón (Mynaportal) y aduanas de Corea",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "mistral-vibe-intrusion-2026-12-24",
+      "titulo": "Mistral Vibe: acceso no autorizado en noviembre (sin confirmar)",
+      "empresa": "Mistral",
+      "fecha_anuncio": "2026-12-24",
+      "url": "https://www.actuia.com/en/news/mistral-ai-warns-some-vibe-users-of-an-intrusion-in-early-november/",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "codex-reinicio-27-y-28-2026-12-27",
+      "titulo": "Reinicio de Codex del 27 completado; otro el 28 (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://codex-reset.com/timeline",
+      "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "amazon-agentes-meta-openai-2026-12-25",
+      "titulo": "Amazon negocia abrir su tienda a los agentes de Meta y OpenAI (sin confirmar)",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-25",
+      "url": "https://pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents",
+      "reportado_en": "informes/2026-12-28"
     }
   ]
 }
