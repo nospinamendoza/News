@@ -1,54 +1,6 @@
 {
-  "actualizado": "2026-12-28T07:30:00-05:00",
+  "actualizado": "2026-12-29T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "market-close-nov27-black-friday-rebound-november-balance",
-      "titulo": "Cierre 27 nov y balance de noviembre (NVIDIA -26,5%)",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://www.techi.com/chip-index-november-2026-third-worst-since-1999-nasdaq-nvidia-close/",
-      "reportado_en": "informes/2026-11-28"
-    },
-    {
-      "id": "adobe-black-friday-9-7b-by-evening-thanksgiving-7-1b",
-      "titulo": "Adobe: Black Friday US$9.700M parcial; IA +162%",
-      "empresa": "Comercio",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://gsmglobalnews.com/article/d20261127-gap1942-adobebf1.html",
-      "reportado_en": "informes/2026-11-28"
-    },
-    {
-      "id": "salesforce-cyber-week-ai-influence-forecast",
-      "titulo": "Salesforce: IA influiría en US$75.800M Cyber Week",
-      "empresa": "Comercio",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/black-friday-2026-sales-cyber-monday-retail-stocks",
-      "reportado_en": "informes/2026-11-28"
-    },
-    {
-      "id": "anthropic-opus-4-5-retirement-jan2027",
-      "titulo": "Claude Opus 4.5 se retira de la API el 22 ene 2027",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-23",
-      "url": "https://platform.claude.com/docs/en/release-notes/overview",
-      "reportado_en": "informes/2026-11-28"
-    },
-    {
-      "id": "openai-gpt-5-6-luna-default-free",
-      "titulo": "GPT-5.6 Luna por defecto en Free y Go",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
-      "reportado_en": "informes/2026-11-28"
-    },
-    {
-      "id": "singapore-us-talks-export-rules",
-      "titulo": "Singapur busca diálogo con EE. UU. sobre reglas de chips",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://scmp.com/week-asia/economics/article/3374665/singapore-seeks-us-talks-ai-chip-export-rules-amid-nvidia-fallout-megaspeed-probe",
-      "reportado_en": "informes/2026-11-28"
-    },
     {
       "id": "openai-countersues-apple-trade-secrets",
       "titulo": "OpenAI contrademanda a Apple",
@@ -2808,6 +2760,110 @@
       "fecha_anuncio": "2026-12-25",
       "url": "https://pymnts.com/news/artificial-intelligence/2026/amazon-could-open-door-to-meta-and-openai-shopping-agents",
       "reportado_en": "informes/2026-12-28"
+    },
+    {
+      "id": "claude-desktop-umber-finch-2026-12-28",
+      "titulo": "Anthropic retira el escáner oculto Umber Finch de Claude Desktop",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-27",
+      "url": "https://gizmodo.com/anthropic-pulls-hidden-spyware-module-from-claude-desktop-after-backlash-2000857174",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "mercados-cierre-2026-12-28",
+      "titulo": "Cierre 28 dic: S&P −0,16 %, SOX +0,84 %, ANT ~US$154",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "futuros-2026-12-29",
+      "titulo": "Futuros 29 dic levemente a la baja; Asia rebota",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://wkzo.com/2026/12/29/us-stock-futures-slip-as-ai-trade-and-cuba-jitters-persist-yields-jump/",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "openai-ingresos-prioridad-ft-2026-12-28",
+      "titulo": "OpenAI pone los ingresos como prioridad (FT, sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "cxmt-sale-lista-1260h-2026-12-28",
+      "titulo": "CXMT sale de la lista militar del Pentágono",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://www.engadget.com/2358525/pentagon-removes-cxmt-blacklist/",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "steinegger-foldseek-deja-claude-2026-12-28",
+      "titulo": "Steinegger deja Claude y cuestiona una patente (alegaciones)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://officechai.com/ai/anthropic-used-foldseek-to-find-patent-pending-dna-enzymes-but-its-co-creator-martin-steinegger-says-claude-now-blocks-his-research/",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "claude-desktop-20-3155-2026-12-28",
+      "titulo": "Claude Desktop 20.3155: memoria fuera de proyectos (sin confirmar)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://releasebot.io/updates/anthropic",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "codex-cloud-preview-ios-2026-12-29",
+      "titulo": "Codex Cloud: vistas previas de apps de iPhone y iPad",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://help.openai.com/en/articles/20001545-using-codex-cloud",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "google-ads-agentes-permiso-2026-12-28",
+      "titulo": "Google exige permiso a los agentes en Ad Manager y DV360 desde enero",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "amazon-agente-salud-rein-2026-12-28",
+      "titulo": "Agente de salud de Amazon engañado (Rein Security)",
+      "empresa": "Amazon",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://reinsec.io/blog/amazon-health-ai-agent-research",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "sony-playstation-ia-datos-2026-12-28",
+      "titulo": "Sony entrena IA con datos de PlayStation",
+      "empresa": "Sony",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://www.ghacks.net/2026/12/28/playstation-privacy-policy-sony-ai-training/",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "microsoft-agentes-sin-jefe-2026-12-29",
+      "titulo": "Microsoft: agentes de programación sin jefe rinden mejor",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest",
+      "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "tipsy-chat-ronda-2026-12-28",
+      "titulo": "Tipsy Chat supera US$1.000M de valoración",
+      "empresa": "Startup",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html",
+      "reportado_en": "informes/2026-12-29"
     }
   ]
 }
