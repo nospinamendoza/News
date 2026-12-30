@@ -1,126 +1,6 @@
 {
-  "actualizado": "2026-12-29T07:30:00-05:00",
+  "actualizado": "2026-12-30T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "openai-countersues-apple-trade-secrets",
-      "titulo": "OpenAI contrademanda a Apple",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "google-workspace-mcp-agents-deadline",
-      "titulo": "Workspace exige MCP/CLI a agentes desde 1 feb 2027",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-24",
-      "url": "https://workspaceupdates.googleblog.com/2026/11/mcp-servers-cli-standardized-usage-tiers-now-available.html",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "anthropic-denies-claude-sabotage-claims",
-      "titulo": "Anthropic niega sabotaje de Claude",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-28",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "uk-parliament-metr-report-anthropic",
-      "titulo": "Parlamento británico pide informe METR sin censura",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-28",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "adobe-black-friday-final-13-1b",
-      "titulo": "Black Friday final US$13.100M (+11,1%)",
-      "empresa": "Comercio",
-      "fecha_anuncio": "2026-11-28",
-      "url": "https://mlq.ai/news/black-friday-2026-adobe-tracks-825-billion-online-so-far-up-91/",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "nvidia-huang-congress-dates-dec",
-      "titulo": "Huang en Cámara 1 dic y Senado 3 dic",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-28",
-      "url": "https://nypost.com/2026/11/28/us-news/nvidia-ceo-jensen-huang-faces-capitol-hill-grilling-over-affairs-china-chip-sales/",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "nvidia-rtx-spark-desktops-on-sale",
-      "titulo": "Mini PC RTX Spark a la venta",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://jingletree.com/the-first-nvidia-rtx-spark-mini-pcs-launch-today-from-asus-dell-and-msi-309939.html",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "gemini-api-tool-retrieval-preview",
-      "titulo": "Gemini API Tool Retrieval preview",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-28",
-      "url": "https://aistart.ai/ainews/gemini-api-tool-retrieval-agents",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "japan-ai-law-penalties-draft",
-      "titulo": "Japón prepara sanciones en su ley de IA",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://www.nippon.com/en/articles/-/58131",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "kenya-ai-guidance-human-approval-agents",
-      "titulo": "Kenia: aprobación humana para pagos de agentes",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://ppc.land/kenyas-privacy-regulator-says-ai-agents-need-human-approval-before-paying/",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "ny-ag-asset-unit-raise-act",
-      "titulo": "Nueva York crea unidad ASSET",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-17",
-      "url": "https://ag.ny.gov/press-release/2026/attorney-general-james-announces-creation-ai-safety-standards-enforcement-and",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "sap-job-cuts-ai",
-      "titulo": "SAP recortaría 10.000 puestos",
-      "empresa": "SAP",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://www.cnbc.com/2026/11/27/sap-job-cuts-ai-restructuring.html",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "xai-grok-bots-multimodel",
-      "titulo": "xAI Grok Bots",
-      "empresa": "xAI",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://newsference.com/c/xai-grok-bots-specialized-agent-teams",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "character-ai-bankruptcy-sale-user-data",
-      "titulo": "Character.AI: Disney oferta base US$20M",
-      "empresa": "Character.AI",
-      "fecha_anuncio": "2026-11-27",
-      "url": "https://decrypt.co/380894/character-ai-bankruptcy-disney-users-grief-resources",
-      "reportado_en": "informes/2026-11-29"
-    },
-    {
-      "id": "aws-reinvent-2026-agenda",
-      "titulo": "AWS re:Invent 30 nov-4 dic",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://aws.amazon.com/events/reinvent/",
-      "reportado_en": "informes/2026-11-29"
-    },
     {
       "id": "gemini-4-argon-carbon-pricing-page-confirmed-dec1",
       "titulo": "Página oficial confirma: Argon y Carbon duplican precio el 1 dic",
@@ -2864,6 +2744,102 @@
       "fecha_anuncio": "2026-12-28",
       "url": "https://finance.yahoo.com/technology/ai/articles/chinese-ai-app-tipsy-doubles-035430748.html",
       "reportado_en": "informes/2026-12-29"
+    },
+    {
+      "id": "google-robo-codigo-gemini4-2026-12-29",
+      "titulo": "Roban código de Gemini 4 Hydrogen y Carbon",
+      "empresa": "Google",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "anthropic-umber-finch-disculpa-oficial-2026-12-29",
+      "titulo": "Anthropic: explicación oficial y disculpa por Umber Finch; también en apps móviles",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "mercados-cierre-2026-12-29",
+      "titulo": "Cierre 29 dic: S&P −0,3 %, Micron −4,5 %, ANT ~US$150",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-213323473.html",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "fed-minutas-previa-2026-12-30",
+      "titulo": "Previa de las minutas de la Fed del 30 dic",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "opus-5-6-zdr-30-dias-2026-12-21",
+      "titulo": "Opus 5.6 guarda datos 30 días incluso con ZDR",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-21",
+      "url": "https://support.claude.com/en/articles/15425695",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "oracle-broadcom-jalapeno-2026-12-29",
+      "titulo": "Oracle tomaría ~US$16.000M de Broadcom para los chips Jalapeño (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://www.theinformation.com/articles/oracle-borrowing-16-billion-buy-openais-jalapeno-chips",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "meta-wang-grabacion-2026-12-29",
+      "titulo": "Grabación filtrada de Alexandr Wang; se disculpa",
+      "empresa": "Meta",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "grok-4-8-beta-privada-2026-12-28",
+      "titulo": "Grok 4.8 en beta privada (sin confirmar)",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-12-28",
+      "url": "https://teslanorth.com/2026/12/28/musk-grok-4-8-beta-limited-spacex-tesla-partners/",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "declaraciones-juradas-seguridad-2026-12-29",
+      "titulo": "Declaraciones juradas sobre recortes de seguridad (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://aiweekly.co/alerts/openai-anthropic-researchers-allege-safety-cuts-in-court-filings",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "techcrunch-ia-2027-tokens-2026-12-29",
+      "titulo": "Tokens +89 % con gasto estable",
+      "empresa": "Varias",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "langlands-prueba-anonima-2026-12-29",
+      "titulo": "Prueba anónima hecha con IA sobre Langlands (sin confirmar)",
+      "empresa": "Investigación",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "vessla-ronda-2026-12-29",
+      "titulo": "Vessla levanta US$3,3M",
+      "empresa": "Startup",
+      "fecha_anuncio": "2026-12-29",
+      "url": "https://arcticstartup.com/vessla-raises-3-3m/",
+      "reportado_en": "informes/2026-12-30"
     }
   ]
 }
