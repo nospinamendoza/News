@@ -1,102 +1,6 @@
 {
-  "actualizado": "2026-12-30T07:30:00-05:00",
+  "actualizado": "2026-12-31T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "gemini-4-argon-carbon-pricing-page-confirmed-dec1",
-      "titulo": "Página oficial confirma: Argon y Carbon duplican precio el 1 dic",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://ai.google.dev/gemini-api/docs/pricing",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "deepmind-kavukcuoglu-ft-self-improvement",
-      "titulo": "Kavukcuoglu: automejora detrás de Gemini",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://mlq.ai/news/deepminds-kavukcuoglu-credits-self-improving-ai-for-googles-gemini-run/",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "microsoft-365-copilot-ubb-delayed-q3-fy27",
-      "titulo": "Cobro por uso de Copilot Business aplazado a ene-mar 2027",
-      "empresa": "Microsoft",
-      "fecha_anuncio": "2026-11-03",
-      "url": "https://www.computing.co.uk/news-network/2026/microsoft-delays-default-copilot-usage-based-billing-til-dececember",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "aws-reinvent-2026-keynote-schedule",
-      "titulo": "Horarios de keynotes re:Invent; Altman en keynote del CEO",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://aws.amazon.com/events/reinvent/sessions/keynotes/",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "anthropic-broadcom-63b-financing",
-      "titulo": "US$63.000M para chips Broadcom de Anthropic",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-10-26",
-      "url": "https://www.khaleejtimes.com/business/wall-street-banks-blackstone-line-up-63-billion-to-finance-broadcom-ai-chips-for-anthropic",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "claude-dwarf-planet-candidate",
-      "titulo": "Aficionados hallan candidato a planeta enano con Claude",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://bestproductivityresources.com/articles/ai-and-tech-news-30-november-2026",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "nvidia-huang-congress-lobbyists-khanna-hassett",
-      "titulo": "Huang contrata cabilderos para el Congreso",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://www.washingtonpost.com/politics/2026/11/29/jensen-huang-has-hired-many-lobbyists-help-prep-congressional-testimony/",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "character-ai-auction-dec1-schedule",
-      "titulo": "Character.AI subasta 1 dic, audiencia 3-4 dic",
-      "empresa": "Character.AI",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://www.thewrap.com/industry-news/tech/disney-character-ai-chatbot-bankruptcy-deal",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "rocket-india-vibe-coding-shutdown",
-      "titulo": "Rocket cierra el 31 dic",
-      "empresa": "Rocket",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "bank-of-england-fsr-ai-financing",
-      "titulo": "Banco de Inglaterra advierte sobre financiación de IA",
-      "empresa": "Regulación",
-      "fecha_anuncio": "2026-11-26",
-      "url": "https://www.bankofengland.co.uk/financial-stability-report/2026/november-2026",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "china-telecom-xing4-1-preview",
-      "titulo": "Xing4.1 Preview con chips Huawei",
-      "empresa": "China Telecom",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://huggingface.co/XingChen-AGI/Xing4.1-Preview",
-      "reportado_en": "informes/2026-11-30"
-    },
-    {
-      "id": "mistral-managed-agents-preview",
-      "titulo": "Mistral Managed Agents preview",
-      "empresa": "Mistral",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://aiwire.world/items/58456",
-      "reportado_en": "informes/2026-11-30"
-    },
     {
       "id": "anthropic-amodei-pace-frontier-part-2-rsi-speed-limit",
       "titulo": "Amodei: límite de 60-90 días a la mejora recursiva",
@@ -2840,6 +2744,150 @@
       "fecha_anuncio": "2026-12-29",
       "url": "https://arcticstartup.com/vessla-raises-3-3m/",
       "reportado_en": "informes/2026-12-30"
+    },
+    {
+      "id": "fed-minutas-diciembre-2026-12-30",
+      "titulo": "Minutas de la Fed: más alzas; algunos consideraron 0,50 puntos",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.federalreserve.gov/monetarypolicy/fomcminutes20261209.htm",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "mercados-cierre-2026-12-30",
+      "titulo": "Cierre 30 dic: S&P −0,84 %, NVIDIA −2,46 %, ANT +2,02 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://finance.yahoo.com/markets/world-indices/articles/major-us-stock-indexes-fared-214225572.html",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "futuros-iran-petroleo-2026-12-31",
+      "titulo": "Futuros 31 dic a la baja; Brent +6 % por Irán",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.cnbc.com/2026/12/31/fed-reserve-minutes-jobless-claims-copper-tariff.html",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "anthropic-demanda-umber-finch-2026-12-30",
+      "titulo": "Demanda colectiva Boswell et al. v. Anthropic",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.notebookcheck.net/Anthropic-hit-with-class-action-lawsuit-after-Claude-Desktop-secretly-scanned-users-PCs.1492758.0.html",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "claude-desktop-sift-glistening-2026-12-30",
+      "titulo": "Sift y Glistening Summit en Claude Desktop (sin confirmar)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://officechai.com/ai/after-umber-finch-users-find-two-more-data-collection-tools-sift-and-glistening-summit-in-claude-desktop/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "amodei-seguridad-prioridad-2027-2026-12-30",
+      "titulo": "Amodei: la seguridad, prioridad número 1 en 2027",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "spacex-grok-destilacion-claude-2026-12-30",
+      "titulo": "NYT: SpaceX entrenó a Grok con respuestas de Claude",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://thenextweb.com/news/spacex-grok-training-claude-anthropic-distillation",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "leyes-raise-ab853-vigor-2027-01-01",
+      "titulo": "La ley RAISE (NY) y la AB 853 (CA) entran en vigor el 1 ene",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.mofo.com/resources/insights/261001-california-revamps-ai-transparency-requirements",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "eeuu-cifrados-reemplazar-2026-12-30",
+      "titulo": "EE. UU. detalla qué cifrados reemplazar",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.nextgov.com/cybersecurity/2026/12/us-officials-detail-cryptography-most-risk-recent-ai-labs-discoveries/418028/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "china-ley-ia-no-aprobada-2026-12-31",
+      "titulo": "China cierra la sesión sin aprobar la ley de IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.chinanews.com.cn/gn/2026/12-31/10758110.shtml",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "francia-ciberataques-ia-2026-12-30",
+      "titulo": "Francia culpa a la IA de una ola de ciberataques",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.france24.com/en/france/20261230-french-pm-lecornu-blames-ai-wave-cyberattacks-after-parliament-site-hit",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "gobernadores-ia-apagado-2026-12-30",
+      "titulo": "Cinco gobernadores piden apagado de IA fuera de control",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.inquirer.com/politics/pennsylvania/josh-shapiro-governor-ai-state-protections-20261230.html",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "qwen-image-3-5-2026-12-30",
+      "titulo": "Alibaba Qwen-Image-3.5",
+      "empresa": "Alibaba",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "corea-colgar-agentes-ia-2026-12-30",
+      "titulo": "Corea del Sur permite colgar llamadas de agentes de IA",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "nejm-ai-revision-pares-2026-12-30",
+      "titulo": "NEJM AI usará IA en la revisión por pares",
+      "empresa": "Investigación",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://the-decoder.com/medical-journal-nejm-ai-makes-ai-checks-a-standard-part-of-peer-review/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "bytedance-seedworld-2026-12-30",
+      "titulo": "ByteDance SeedWorld 1.0 Preview",
+      "empresa": "ByteDance",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "noxbastion-ronda-2026-12-30",
+      "titulo": "NoxBastion levanta US$3,5M",
+      "empresa": "Startup",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://globenewswire.com/news-release/2026/12/30/3428629/0/en/noxbastion-raises-us-3-5-million-in-seed-funding.html",
+      "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "pentagono-spacex-ia-contrato-2026-12-30",
+      "titulo": "Pentágono-SpaceX: acuerdo de IA hasta US$2.840M (sin confirmar)",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://www.yahoo.com/news/politics/articles/pentagon-ai-office-handed-spacex-191958557.html",
+      "reportado_en": "informes/2026-12-31"
     }
   ]
 }
