@@ -1,102 +1,6 @@
 {
-  "actualizado": "2026-12-31T07:30:00-05:00",
+  "actualizado": "2027-01-01T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "anthropic-amodei-pace-frontier-part-2-rsi-speed-limit",
-      "titulo": "Amodei: límite de 60-90 días a la mejora recursiva",
-      "empresa": "Anthropic",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "nvidia-compliance-overhaul-nov30",
-      "titulo": "NVIDIA amplía cumplimiento de seguridad nacional",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "aws-amazon-quick-docs-sheets-slides",
-      "titulo": "Amazon Quick Docs, Sheets y Slides",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://finance.yahoo.com/technology/article/amazon-takes-aim-at-microsoft-and-nvidia-as-its-cloud-conference-kicks-off-151806551.html",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "amazon-trainium-direct-sales-late-2027",
-      "titulo": "Amazon venderá Trainium desde fines de 2027",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://mlq.ai/news/amazon-readies-trainium-sales-outside-aws-as-reinvent-opens/",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "market-close-nov30-nasdaq-anthropic-nvidia",
-      "titulo": "Cierre 30 nov: Nasdaq +1,45%, ANT +16%",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "adobe-cyber-monday-partial-8-7b",
-      "titulo": "Cyber Monday parcial US$8.700M",
-      "empresa": "Comercio",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://agilebrandguide.com/yesterdays-marketing-technology-ai-news-december-1-2026/",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "google-gemini-notebook-api-mcp",
-      "titulo": "Gemini Notebook API y MCP preview",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3345505_gemini-notebook-lex-notebooklm-a-son-api-et-son-serveur-mcp-claude-chatgpt-ou-encore-cursor-peut-sy-connecter",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "openai-agent-builder-evals-prompts-api-shutdown",
-      "titulo": "OpenAI cierra Agent Builder, Evals y Prompts API",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://techthrum.com/openai-shuts-down-agent-builder-evals-and-its-prompts-api-today/",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "deepseek-v4-preview-open-source",
-      "titulo": "DeepSeek-V4 preview (sin confirmar)",
-      "empresa": "DeepSeek",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://www.limbo.news/en/news/ingested-v54cu",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "mistral-clipstral-multimodal-embed",
-      "titulo": "Mistral Clipstral",
-      "empresa": "Mistral",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://mistral.ai/news/mistral-multimodal-embed/",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "meta-mtia-gen4",
-      "titulo": "Meta MTIA 4ª generación",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-11-29",
-      "url": "https://theindextoday.com/meta-unveils-fourth-generation-of-in-house-ai-chips-as-it-races-to-cut-nvidia-reliance/",
-      "reportado_en": "informes/2026-12-01"
-    },
-    {
-      "id": "coreweave-4-3b-loan-meta-georgia",
-      "titulo": "CoreWeave préstamo US$4.300M",
-      "empresa": "CoreWeave",
-      "fecha_anuncio": "2026-11-30",
-      "url": "https://www.bloomberg.com/news/articles/2026-11-30/coreweave-kicks-off-sale-of-4-3-billion-chip-loan-tied-to-meta",
-      "reportado_en": "informes/2026-12-01"
-    },
     {
       "id": "aws-reinvent-garman-keynote-ergo-agents-dec1",
       "titulo": "re:Invent: Amazon Ergo y gobierno de agentes",
@@ -2888,6 +2792,86 @@
       "fecha_anuncio": "2026-12-30",
       "url": "https://www.yahoo.com/news/politics/articles/pentagon-ai-office-handed-spacex-191958557.html",
       "reportado_en": "informes/2026-12-31"
+    },
+    {
+      "id": "mercados-cierre-anual-2026-12-31",
+      "titulo": "Cierre 2026: S&P +6,1 %, cuarto mes a la baja; ANT −5,7 %",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.investing.com/news/stock-market-news/factboxsp-500-advances-for-2026-despite-losses-in-final-four-months-5109546",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "xai-grok-5-beta-2026-12-31",
+      "titulo": "Grok 5 en beta cerrada",
+      "empresa": "xAI",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://spacexsi.com/news/grok-5",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "ley-chips-fecha-vigor-2027-01-01",
+      "titulo": "Ley de chips: ley el 1 o 2 ene; sin guía BIS ni contramedida china",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://www.cbsnews.com/news/export-controls-modernization-act-ai-chips-china/",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "petroleo-iran-2026-12-31",
+      "titulo": "Brent ~US$90 (+7 %) por Irán; Trump: nada inminente",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://arabnews.com/middle-east/donald-trump-says-iran-strikes-not-imminent-as-tehran-seeks-regional-talks-3018466",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "ny-raise-portal-2027-01-01",
+      "titulo": "NY abre el portal RAISE; leyes estatales arrancan",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://www.dfs.ny.gov/digit/Frontier-Developers",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "ant-lockup-303m-2026-12-31",
+      "titulo": "ANT: desbloqueos 5 ene, 19 ene y 2 feb",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/anthropic-stock-lock-up-expiry-january-february-2027",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "anthropic-intentos-hackeo-reuters-2026-12-30",
+      "titulo": "Reuters: intentos de hackeo fallidos a Anthropic",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://thenextweb.com/news/anthropic-hacking-attempts-google-gemini-theft-reuters",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "xi-discurso-ia-2026-12-31",
+      "titulo": "Xi destaca la IA china en su discurso de Año Nuevo",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.yahoo.com/news/world/articles/chinas-xi-praises-ai-progress-134825545.html",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "suleyman-predicciones-2027-2026-12-30",
+      "titulo": "Suleyman: 15 predicciones para 2027",
+      "empresa": "Microsoft",
+      "fecha_anuncio": "2026-12-30",
+      "url": "https://thenextweb.com/news/suleyman-ai-predictions-2027-rogue-agents-pause",
+      "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "brockman-ano-nuevo-2027-01-01",
+      "titulo": "Brockman: mensaje de Año Nuevo (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://www.kucoin.com/news/flash/openai-president-emphasizes-agi-s-role-in-benefiting-humanity-in-2027-new-year-message",
+      "reportado_en": "informes/2027-01-01"
     }
   ]
 }
