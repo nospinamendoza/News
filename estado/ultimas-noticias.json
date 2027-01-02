@@ -1,94 +1,6 @@
 {
-  "actualizado": "2027-01-01T07:30:00-05:00",
+  "actualizado": "2027-01-02T07:30:00-05:00",
   "noticias": [
-    {
-      "id": "aws-reinvent-garman-keynote-ergo-agents-dec1",
-      "titulo": "re:Invent: Amazon Ergo y gobierno de agentes",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://www.logicata.com/blog/31-announcements-aws-reinvent-2026-keynote/",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "openai-aws-altman-gpt6-cyber-bedrock-dec1",
-      "titulo": "GPT-6 Cyber en Bedrock; Altman en re:Invent",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://singjupost.com/transcript-aws-reinvent-2026-ceo-keynote-ft-matt-garman-sam-altman/",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "huang-house-closed-door-interview-dec1",
-      "titulo": "Huang declara a puerta cerrada en la Cámara",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-jensen-huang-congress-china-testimony.html",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "adobe-cyber-monday-final-15-6b",
-      "titulo": "Cyber Monday récord US$15.600M",
-      "empresa": "Comercio",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://startupfortune.com/adobe-says-cyber-monday-hit-a-record-156-billion-as-ai-referred-traffic-jumped-91/",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "market-close-dec1-chips-rebound",
-      "titulo": "Cierre 1 dic: chips rebotan",
-      "empresa": "Mercados",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://www.freemalaysiatoday.com/category/business/2026/12/02/wall-street-ends-higher-as-bruised-ai-trade-steadies",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "nvidia-spacex-kyber-galaxy-orbital-dec1",
-      "titulo": "NVIDIA y SpaceX Kyber Galaxy",
-      "empresa": "NVIDIA",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://www.cnbc.com/2026/12/01/nvidia-kyber-galaxy-spacex-space.html",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "apple-alleges-openai-481-trade-secrets",
-      "titulo": "Apple acusa a OpenAI de robar 481 secretos",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://www.businessinsider.com/apple-says-openai-stole-481-trade-secrets-in-recruiting-war-2026-12",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "openai-codex-browser-desktop-control",
-      "titulo": "Codex controla navegador y escritorio",
-      "empresa": "OpenAI",
-      "fecha_anuncio": "2026-12-02",
-      "url": "https://www.ai-news-brief.info/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously-2/",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "meta-muse-charm-299-verizon",
-      "titulo": "Meta Muse Charm US$299",
-      "empresa": "Meta",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://www.cnbc.com/2026/12/01/meta-muse-charm-ai-agent-hardware.html",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "google-search-personal-agent-2027-report",
-      "titulo": "Google Search como agente personal en 2027 (reporte)",
-      "empresa": "Google",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://the-decoder.com/google-reportedly-plans-to-turn-search-into-a-personal-ai-agent-that-emails-shops-and-calls-businesses/",
-      "reportado_en": "informes/2026-12-02"
-    },
-    {
-      "id": "mufg-aws-ai-partnership",
-      "titulo": "MUFG elige a AWS para IA",
-      "empresa": "Amazon",
-      "fecha_anuncio": "2026-12-01",
-      "url": "https://press.aboutamazon.com/aws/2026/12/mufg-works-with-aws-to-drive-transformation-toward-an-ai-native-financial-group-where-all-employees-use-ai-to-accelerate-generative-ai-adoption",
-      "reportado_en": "informes/2026-12-02"
-    },
     {
       "id": "aws-reinvent-swami-data-ai-keynote-dec2",
       "titulo": "re:Invent día 2: Claude on-premises, Context, Ops Agent",
@@ -2872,6 +2784,102 @@
       "fecha_anuncio": "2027-01-01",
       "url": "https://www.kucoin.com/news/flash/openai-president-emphasizes-agi-s-role-in-benefiting-humanity-in-2027-new-year-message",
       "reportado_en": "informes/2027-01-01"
+    },
+    {
+      "id": "iran-guerra-reanudada-2027-01-01",
+      "titulo": "EE. UU. e Israel reanudan ataques contra Irán; veto a terminales del Golfo",
+      "empresa": "Mercados",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://www.cbsnews.com/live-updates/us-airstrikes-iran-trump-tehran/",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "anthropic-sift-titulos-ubicacion-2027-01-01",
+      "titulo": "Anthropic admite envío de títulos de chats y ubicación a Sift",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://support.claude.com/en/articles/19350237-chat-titles-and-location-data-erroneously-shared-with-our-fraud-prevention-provider",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "chatgpt-mac-codigo-subido-2026-12-31",
+      "titulo": "App de ChatGPT para Mac subía código con la privacidad desactivada",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.digitaltrends.com/computing/chatgpt-mac-app-made-your-privacy-switches-look-pretty-useless-for-protecting-local-code/",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "gemini-flash-precio-doble-2027-01-01",
+      "titulo": "La API de Gemini 3.8/3.6 Flash duplica su precio",
+      "empresa": "Google",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://aistudio.google.com/docs/pricing",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "claude-verificacion-edad-2027-01-01",
+      "titulo": "Claude verifica la edad en CA, CO y NY (sin confirmar)",
+      "empresa": "Anthropic",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://businessupturn.com/technology/claude-now-checks-your-age-at-sign-up-in-california-colorado-and-new-york/",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "jeffries-pausa-modelos-2027-01-01",
+      "titulo": "Jeffries pide pausar modelos avanzados; audiencia 9 feb",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://www.yahoo.com/news/politics/articles/incoming-us-house-speaker-jeffries-183424753.html",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "casa-blanca-auditores-2027-01-01",
+      "titulo": "Casa Blanca: se cumplió el plazo de auditores (sin confirmar)",
+      "empresa": "Regulación",
+      "fecha_anuncio": "2027-01-01",
+      "url": "https://mlq.ai/news/ai-labs-get-a-dec-31-deadline-to-hire-outside-safety-auditors/",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "plaud-brecha-2026-12-31",
+      "titulo": "Plaud: acceso no autorizado a grabaciones",
+      "empresa": "Startup",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.engadget.com/2361670/plaud-users-recordings-transcriptions-and-ai-summaries-were-accessed-in-cybersecurity-incident/",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "virginia-emergencia-ciber-2026-12-31",
+      "titulo": "Virginia declara emergencia por ciberataques",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "bancos-europeos-ciber-2026-12-31",
+      "titulo": "18 bancos europeos limitan la banca en línea",
+      "empresa": "Seguridad",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "river-1-base-2026-12-31",
+      "titulo": "River-1-Base: modelo abierto de 2,66 billones de parámetros",
+      "empresa": "Startup",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://letsdatascience.com/news/river-ai-releases-266t-parameter-open-weight-model-river-1-b-4b1eef1c",
+      "reportado_en": "informes/2027-01-02"
+    },
+    {
+      "id": "openai-riemann-preprints-2026-12-31",
+      "titulo": "OpenAI publica manuscritos sobre Riemann (sin confirmar)",
+      "empresa": "OpenAI",
+      "fecha_anuncio": "2026-12-31",
+      "url": "https://thedefiant.io/frontier/ai/openai-posts-12-math-preprints-including-a-riemann-claim",
+      "reportado_en": "informes/2027-01-02"
     }
   ]
 }
